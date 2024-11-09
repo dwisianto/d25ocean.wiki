@@ -1,2 +1,2 @@
-- Home [h24](home-page24) [h25])home-page25)
+- Home [h24](home-page24) [h25](home-page25)
 - DOcean 
