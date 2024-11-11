@@ -20,3 +20,12 @@
 
 1.
 1. https://www.digitalocean.com/community/tutorials/opening-a-port-on-linux
+
+
+####
+
+1. https://github.com/eliasdabbas/dash-file-browser
+1. https://github.com/eliasdabbas/advertools
+1. https://github.com/PacktPublishing/Interactive-Dashboards-and-Data-Apps-with-Plotly-and-Dash
+1. https://community.plotly.com/t/best-way-to-handle-user-upload-pdf-files/39373/2
+1. https://dash.plotly.com/dash-core-components/upload
