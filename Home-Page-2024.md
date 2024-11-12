@@ -1,15 +1,38 @@
 #### Digital Ocean
 
+1. Git 
 1. SSH Key Generation
 1. SSH Copy ID
 1. API Keygen
 1. doctl 
+
+#### Git
+
+- checkout a single branch
+git clone git@xxx.yyy.zzz --branch current_banch_name --single-branch
+- switch to another single branch
+```
+git fetch origin a_new_branch_name
+git checkout -b a_new_branch_name
+```
 
 ####
 1. code >>>> Remote Explorer >>>> missing connection button
 1. ls ~/.root/vscode-serer
 1. su user_name   # change user
  
+
+#### Create a regular user
+
+
+- /home/dsm
+
+
+#### Make a user
+
+- login as root
+- su user_name
+
 
 #### Anaconda
 
@@ -18,11 +41,14 @@
 
 #### Flask
 
-1.
+
 1. https://www.digitalocean.com/community/tutorials/opening-a-port-on-linux
 
 
-####
+### Plotly Dash
+
+
+#### Others
 
 1. https://github.com/eliasdabbas/dash-file-browser
 1. https://github.com/eliasdabbas/advertools
