@@ -47,12 +47,16 @@ git checkout -b a_new_branch_name
 
 ### Plotly Dash
 
-- https://medium.easyread.co/load-unload-data-pydantic-0e5a4f3c0aa6
+- https://pypi.org/project/dash-oop-components/
+- https://www.dash-mantine-components.com/
+- https://github.com/Spyhuntr/dmc-dbc-building-blocks
+- https://github.com/RenaudLN/dash-pydantic-form?tab=readme-ov-file
+
 
 #### Pydantics
 
-- 
-
+ 
+- https://medium.easyread.co/load-unload-data-pydantic-0e5a4f3c0aa6
 
 #### Econmics
 
