@@ -47,6 +47,17 @@ git checkout -b a_new_branch_name
 
 ### Plotly Dash
 
+- https://medium.easyread.co/load-unload-data-pydantic-0e5a4f3c0aa6
+
+#### Pydantics
+
+- 
+
+
+#### Econmics
+
+- https://github.com/sekhansen/text_algorithms_econ
+- 
 
 #### Others
 
