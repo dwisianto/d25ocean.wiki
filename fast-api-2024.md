@@ -1,5 +1,9 @@
 # Fast Api Tutorial
 
+- [Starlette](https://www.starlette.io/)
+- [Pydantic](https://docs.pydantic.dev/latest/)
+- [Uvicorn](https://www.uvicorn.org/).
+
 
 ## Tutorial
 
@@ -8,11 +12,7 @@
 - https://www.geeksforgeeks.org/fastapi-introduction/
 - https://christophergs.com/tutorials/ultimate-fastapi-tutorial-pt-1-hello-world/
 
-### Misc
 
-- https://www.starlette.io/
-- https://docs.pydantic.dev/latest/
-- 
 
 ## Quick Start
 
@@ -43,6 +43,10 @@ def read_root():
 def read_item(item_id: int, q: Union[str, None] = None):
     return {"item_id": item_id, "q": q}
 ```
+
+# Run the server with **fastapi dev fastapi_main.py**  
+# By default, fastapi dev will start with auto-reload enabled for local development.
+# The command fastapi dev reads your main.py file, detects the FastAPI app in it, and starts a server using [Uvicorn](https://www.uvicorn.org/).
 
 ### Example 2
 
