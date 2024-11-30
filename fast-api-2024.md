@@ -46,9 +46,15 @@ def read_item(item_id: int, q: Union[str, None] = None):
     return {"item_id": item_id, "q": q}
 ```
 
-# Run the server with **fastapi dev fastapi_main.py**  
-# By default, fastapi dev will start with auto-reload enabled for local development.
-# The command fastapi dev reads your main.py file, detects the FastAPI app in it, and starts a server using [Uvicorn](https://www.uvicorn.org/).
+
+- Run the server with **fastapi dev fastapi_main.py**  
+- By default, fastapi dev will start with auto-reload enabled for local development.
+- The command fastapi dev reads your main.py file, detects the FastAPI app in it, and starts a server using [Uvicorn](https://www.uvicorn.org/).
+
+- open a browser
+- Go to the **http://127.0.0.1:8000/docs*
+- And now, go to **http://127.0.0.1:8000/redoc**
+
 
 ### Example 2
 
