@@ -12,7 +12,9 @@
 - https://www.geeksforgeeks.org/fastapi-introduction/
 - https://christophergs.com/tutorials/ultimate-fastapi-tutorial-pt-1-hello-world/
 
+### Misc
 
+- [fastapi-vs-django](https://blog.jetbrains.com/pycharm/2023/12/django-vs-fastapi-which-is-the-best-python-web-framework/#django-vs.-fastapi-a-comparison)
 
 ## Quick Start
 
