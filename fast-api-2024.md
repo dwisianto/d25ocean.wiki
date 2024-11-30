@@ -24,15 +24,29 @@
 ```
 conda create --name py310_fastapi_$(date +%F) --clone py310
 conda activate py310_fastapi_$(date +%F)
-pip install fastapi
+pip install "fastapi[standard]"
 ```
 
 ```
+from typing import Union
 
+from fastapi import FastAPI
+
+app = FastAPI()
+
+
+@app.get("/")
+def read_root():
+    return {"Hello": "World"}
+
+@app.get("/items/{item_id}")
+def read_item(item_id: int, q: Union[str, None] = None):
+    return {"item_id": item_id, "q": q}
 ```
 
 ### Example 2
 
+- https://stackoverflow.com/questions/71249447/uvicorn-isnt-running-when-i-execute-it-via-a-script
 
 To run from the terminal commands
 
