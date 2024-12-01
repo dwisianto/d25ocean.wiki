@@ -15,6 +15,14 @@
 - password is using either SSH-config or conventional username and password
  : num of cpus, memory, and storage
 
+- The ssh-key needs to be copied to the droplet if the typical username-and-password is selected.
+
+```
+cd ~/.ssh/
+keygen
+ssh-copy-key
+```
+
 #### SSH Config
 
 - Digital Ocean 
