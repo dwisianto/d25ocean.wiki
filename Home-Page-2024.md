@@ -1,12 +1,12 @@
 #### Digital Ocean
 
-1. Droplet Creation : 
-1. Networking & Firewall: 
-1. Git 
+1. Droplet Creation : num of cpus, memory, and storage
+1. Networking & Firewall : inbound and outbound
 1. SSH Key Generation
 1. SSH Copy ID
 1. API Keygen
 1. doctl 
+1. Git 
 
 
 #### Networking & Firewall
