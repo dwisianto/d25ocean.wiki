@@ -6,6 +6,28 @@
 1. API Keygen
 1. doctl 
 
+
+#### Networking & Firewall
+
+
+#### Inbound
+      
+Type | Protocol | Port Range | Sources |  
+-- | -- | -- | -- | --
+SSH | TCP | 22 | All IPv4       All IPv6 |  
+Custom | TCP | 8050 | All IPv4       All IPv6 |  
+
+#### Outbound
+      
+Type | Protocol | Port Range | Destinations |  
+-- | -- | -- | -- | --
+ICMP | ICMP |   | All IPv4       All IPv6 |  
+All TCP | TCP | All ports | All IPv4       All IPv6 |  
+All UDP | UDP | All ports | All IPv4       All IPv6 |  
+
+
+
+
 #### Git
 
 - checkout a single branch
