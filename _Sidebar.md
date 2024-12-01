@@ -1,4 +1,4 @@
 - Home [h24](home-page-2024) [h25](home-page-2025)
-- DOcean 
+- DOcean  [do24](digital-ocean-2024) [do25](digital-ocean-2025)
 - FastApi [fa24](fast-api-2024) [f-api25](fast-api-2025) 
 - Django
