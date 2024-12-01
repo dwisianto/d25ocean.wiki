@@ -1,7 +1,7 @@
 ## Digital Ocean
 
-1. Droplet Creation : num of cpus, memory, and storage
-1. MacOs SSH Config
+1. Droplet Creation
+1. SSH Config
 1. Networking & Firewall : inbound and outbound
 1. SSH Key Generation
 1. SSH Copy ID
@@ -9,23 +9,17 @@
 1. doctl 
 1. Git 
 
+#### Droplet Creation
 
+- user: root
+- password is using either SSH-config or conventional username and password
+ : num of cpus, memory, and storage
 
-
-#### SSH
+#### SSH Config
 
 - Digital Ocean 
   - ~/.ssh/authorized_keys
   - chmod 600 ~/.ssh/authorized_keys
-- Macos Client Machine
-  - $HOME/.ssh/config
-  - ssh ~/.ssh/config/id_rsa_do2024 user@ip
-
-
-
-## MacOs SSH Config
-
-- cd $HOME/
 
 ```
 Host uuu.xxx.yyy.zz
@@ -33,6 +27,14 @@ Host uuu.xxx.yyy.zz
   User root
   IdentityFile ~/.ssh/id_rsa_digital_ocean2024
 ```
+
+- Macos Client Machine
+  - $HOME/.ssh/config
+  - ssh ~/.ssh/config/id_rsa_do2024 user@ip
+
+
+
+
 
 #### Networking & Firewall
 
