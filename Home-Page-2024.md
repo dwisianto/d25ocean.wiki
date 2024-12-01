@@ -1,5 +1,7 @@
 #### Digital Ocean
 
+1. Droplet Creation : 
+1. Networking & Firewall: 
 1. Git 
 1. SSH Key Generation
 1. SSH Copy ID
