@@ -1,27 +1,25 @@
 ## Digital Ocean
 
-1. Droplet Creation
-1. SSH Config
-1. Networking & Firewall : inbound and outbound
+1. [Droplet Creation](#-droplet-creation)
+1. [SSH Config](#ss-config)
 1. SSH Key Generation
 1. SSH Copy ID
 1. Create User
-  1. API Keygen
+1. Networking & Firewall : inbound and outbound
+1. API Keygen
 1. doctl 
 1. Git 
 
 | | | | | 
 |-|-|-|-|
 | | | | | 
-| | | |  [how-to-add-and-delete-users](https://www.digitalocean.com/community/tutorial-collections/how-to-add-and-delete-users)
- |
+| | | |  [how-to-add-and-delete-users](https://www.digitalocean.com/community/tutorial-collections/how-to-add-and-delete-users) |
 
 #### Droplet Creation
 
+- num of cpus, memory, and storage
 - user: root
 - password is using either SSH-config or conventional username and password
- : num of cpus, memory, and storage
-
 - The ssh-key needs to be copied to the droplet if the typical username-and-password is selected.
 
 ```
@@ -48,7 +46,15 @@ Host uuu.xxx.yyy.zz
   - ssh ~/.ssh/config/id_rsa_do2024 user@ip
 
 
+#### Create User
 
+- [how-to-add-and-delete-users](https://www.digitalocean.com/community/tutorial-collections/how-to-add-and-delete-users)
+- [how-to-add-and-delete-users-on-ubuntu-20-04](https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-ubuntu-20-04)
+
+| | | | | 
+|-|-|-|-|
+| | | | | 
+| | | |  [how-to-add-and-delete-users](https://www.digitalocean.com/community/tutorial-collections/how-to-add-and-delete-users) |
 
 
 #### Networking & Firewall
