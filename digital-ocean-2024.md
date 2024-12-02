@@ -43,6 +43,7 @@ Host uuu.xxx.yyy.zz
 
 - Macos Client Machine
   - $HOME/.ssh/config
+  - ssh-copy-id usr@uu.xx.yy.zzz
   - ssh ~/.ssh/config/id_rsa_do2024 user@ip
 
 
