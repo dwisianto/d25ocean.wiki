@@ -19,13 +19,12 @@
 
 - num of cpus, memory, and storage
 - user: root
-- password is using either SSH-config or conventional username and password
-- The ssh-key needs to be copied to the droplet if the typical username-and-password is selected.
+- password is using either SSH-config or conventional username-and-password
+- The ssh-key needs to be copied to the droplet if the conventional username-and-password is selected.
 
 ```
 cd ~/.ssh/
-keygen
-ssh-copy-key
+ssh-keygen -t ed25519 -C xxx@yyy.com -f id_rsa_ocean2024
 ```
 
 #### SSH Config
