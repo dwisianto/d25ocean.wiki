@@ -50,6 +50,8 @@ Host uuu.xxx.yyy.zz
 
 - [how-to-add-and-delete-users](https://www.digitalocean.com/community/tutorial-collections/how-to-add-and-delete-users)
 - [how-to-add-and-delete-users-on-ubuntu-20-04](https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-ubuntu-20-04)
+- useradd dwyks
+- visudo
 
 | | | | | 
 |-|-|-|-|
