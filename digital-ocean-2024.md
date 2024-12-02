@@ -1,11 +1,11 @@
 ## Digital Ocean
 
-1. [Droplet Creation](#-droplet-creation)
-1. [SSH Config](#ss-config)
+1. [Droplet Creation](#droplet-creation)
+1. [SSH Config](#ssh-config)
 1. SSH Key Generation
 1. SSH Copy ID
-1. Create User
-1. Networking & Firewall : inbound and outbound
+1. [Create User](#create-user)
+1. Networking & Firewall
 1. API Keygen
 1. doctl 
 1. Git 
