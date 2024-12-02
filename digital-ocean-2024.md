@@ -53,6 +53,11 @@ Host uuu.xxx.yyy.zz
 - useradd wxyz
 - visudo
 
+Alternatively one can modify the sudoers file using the following command
+- sudo vi /etc/sudoers
+- apt install pkexec
+- pkexec chmod 0440 /etc/sudoers
+
 ```
 # User privilege specification
 root    ALL=(ALL:ALL) ALL
