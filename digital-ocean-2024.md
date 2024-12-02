@@ -6,10 +6,15 @@
 1. SSH Key Generation
 1. SSH Copy ID
 1. Create User
-  - [how-to-add-and-delete-users](https://www.digitalocean.com/community/tutorial-collections/how-to-add-and-delete-users)
-1. API Keygen
+  1. API Keygen
 1. doctl 
 1. Git 
+
+| | | | | 
+|-|-|-|-|
+| | | | | 
+| | | |  [how-to-add-and-delete-users](https://www.digitalocean.com/community/tutorial-collections/how-to-add-and-delete-users)
+ |
 
 #### Droplet Creation
 
