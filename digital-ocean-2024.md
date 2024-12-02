@@ -65,6 +65,9 @@ root    ALL=(ALL:ALL) ALL
 wxyz   ALL=(ALL:ALL) ALL
 ```
 
+- 
+- [setting-up-a-new-user-using-ssh](https://www.digitalocean.com/community/questions/setting-up-a-new-user-using-ssh)
+
 | | | | | 
 |-|-|-|-|
 | | | | | 
