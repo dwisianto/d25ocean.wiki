@@ -11,12 +11,10 @@ from gensim.corpora import Dictionary
 from gensim.models import TfidfModel, OkapiBM25Model
 from gensim.similarities import SparseMatrixSimilarity
 from gensim.test.utils import common_texts as corpus
->>>
 
 dictionary = Dictionary(corpus)  # fit dictionary
 query_model = TfidfModel(dictionary=dictionary, smartirs='bnn')  # enforce binary weights
 document_model = OkapiBM25Model(dictionary=dictionary)  # fit bm25 model
->>>
 
 bow_corpus = [dictionary.doc2bow(line) for line in corpus]  # convert corpus to BoW format
 bm25_corpus = document_model[bow_corpus]
@@ -26,5 +24,4 @@ query = 'graph trees computer'.split()  # make a query
 bow_query = dictionary.doc2bow(query)
 bm25_query = query_model[bow_query]
 similarities = index[bm25_query]  # calculate similarity of query to each doc from bow_corpus
-
 ```
