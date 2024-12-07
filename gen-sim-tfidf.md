@@ -2,7 +2,7 @@
 
 - https://radimrehurek.com/gensim/similarities/docsim.html
 - [SparseMatrixSim](https://radimrehurek.com/gensim/similarities/docsim.html#gensim.similarities.docsim.SparseMatrixSimilarity)
--
+- [Cosine Similarity](#cosine-similarity)
 
 #### Okapi
 
@@ -25,3 +25,8 @@ bow_query = dictionary.doc2bow(query)
 bm25_query = query_model[bow_query]
 similarities = index[bm25_query]  # calculate similarity of query to each doc from bow_corpus
 ```
+
+# Cosine Similarity
+
+$d(x,y)$
+
