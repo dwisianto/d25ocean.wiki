@@ -28,5 +28,9 @@ similarities = index[bm25_query]  # calculate similarity of query to each doc fr
 
 # Cosine Similarity
 
-$d(x,y)$
+$d(x,y) < d(x,z) + d(y,z)$
+
+A dissimilarity measure $d(x,y)$ that satisfies the triangle inequality 
+$d(x,y) ≤d(x,z) + d(z,y)$ for any z.
+Intuitively, this is the requirement that the direct path from x to y is the shortest, and any detour over another point z is at least as long. 
 
