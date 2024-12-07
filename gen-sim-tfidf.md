@@ -28,7 +28,16 @@ similarities = index[bm25_query]  # calculate similarity of query to each doc fr
 
 # Cosine Similarity
 
+- https://stackoverflow.com/questions/41105806/is-it-possible-to-use-kdtree-with-cosine-similarity
+- https://github.com/yueyu1030/COSINE
+- https://github.com/nwojke/cosine_metric_learning
 - https://github.com/brohrer/sharpened-cosine-similarity
+- https://github.com/sergeio/text_clustering
+- https://github.com/sergeio/text_clustering
+- https://github.com/swapnilg915/cosine_similarity_using_embeddings
+- https://github.com/wrathematics/coop
+- https://github.com/katsura-jp/pytorch-cosine-annealing-with-warmup
+- 
 
 ## Triangle Inequality
 
