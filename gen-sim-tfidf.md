@@ -28,6 +28,10 @@ similarities = index[bm25_query]  # calculate similarity of query to each doc fr
 
 # Cosine Similarity
 
+- https://github.com/brohrer/sharpened-cosine-similarity
+
+## Triangle Inequality
+
 $d(x,y) < d(x,z) + d(y,z)$
 
 A dissimilarity measure $d(x,y)$ that satisfies the triangle inequality 
