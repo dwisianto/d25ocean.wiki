@@ -1,5 +1,8 @@
 Welcome to the d25ocean wiki!
 
+- [digital_ocean](https://www.digitalocean.com/)
+  - [login](https://cloud.digitalocean.com/login)
+
 
 ### Inspiration
 
