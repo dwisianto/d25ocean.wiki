@@ -1,8 +1,14 @@
 
 
 - https://radimrehurek.com/gensim/similarities/docsim.html
+- 
 - [SparseMatrixSim](https://radimrehurek.com/gensim/similarities/docsim.html#gensim.similarities.docsim.SparseMatrixSimilarity)
 - [Cosine Similarity](#cosine-similarity)
+
+#### Dictionary
+
+- Dictionary Update
+- https://github.com/piskvorky/gensim/issues/1178
 
 #### Okapi
 
