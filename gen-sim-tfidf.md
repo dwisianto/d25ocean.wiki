@@ -28,6 +28,7 @@ similarities = index[bm25_query]  # calculate similarity of query to each doc fr
 
 # Cosine Similarity
 
+- https://github.com/beekbin/bert-cosine-sim
 - https://stackoverflow.com/questions/41105806/is-it-possible-to-use-kdtree-with-cosine-similarity
 - https://github.com/yueyu1030/COSINE
 - https://github.com/nwojke/cosine_metric_learning
