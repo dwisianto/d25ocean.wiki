@@ -3,3 +3,4 @@
 - FastApi [fa24](fast-api-2024) [f-api25](fast-api-2025) 
 - Django
 - GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi)
+- DataFrame [utils](data-frame-utils)
