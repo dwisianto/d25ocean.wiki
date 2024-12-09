@@ -14,6 +14,14 @@
 | | | | https://github.com/wendykan/DeepLearningMovies/blob/master/BagOfWords.py |
 | | | | |
 
+| | | | |
+|-|-|-|-|
+| | | | |
+| | | | https://paperswithcode.com/paper/absapp-a-portable-weakly-supervised-aspect |
+| | | | |
+| | | | |
+| | | | |
+
 
 
 
