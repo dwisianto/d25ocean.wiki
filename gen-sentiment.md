@@ -2,6 +2,7 @@
 | | | | |
 |-|-|-|-|
 | | | | |
+| | | | https://github.com/vivekn/sentiment |
 | | | | https://github.com/abdulfatir/twitter-sentiment-analysis |
 | | | | https://github.com/ScalaConsultants/Aspect-Based-Sentiment-Analysis?tab=readme-ov-file |
 | | | | https://github.com/cjhutto/vaderSentiment |
