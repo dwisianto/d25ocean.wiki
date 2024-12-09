@@ -2,5 +2,5 @@
 - DOcean  [do24](digital-ocean-2024) [do25](digital-ocean-2025)
 - FastApi [fa24](fast-api-2024) [f-api25](fast-api-2025) 
 - Django
-- GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi)
+- GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi) [sentiment](gen-sentiment)
 - DataFrame [utils](data-frame-utils)
