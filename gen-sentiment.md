@@ -23,6 +23,13 @@
 | | | | |
 | | | | |
 
+| | | | | 
+|-|-|-|-|
+| | | | | 
+| | | |  |
+| | | | https://stackoverflow.com/questions/33241842/textblob-naivebayesanalyzer-extremely-slow-compared-to-pattern | 
+ 
+
 
 
 
