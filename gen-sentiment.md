@@ -18,7 +18,7 @@
 |-|-|-|-|
 | | | | |
 | | | | https://paperswithcode.com/paper/absapp-a-portable-weakly-supervised-aspect |
-| | | | |
+| | | | https://intellabs.github.io/nlp-architect/absa_solution.html |
 | | | | |
 | | | | |
 
