@@ -10,9 +10,21 @@
 | | | | https://github.com/baidu/Senta |
 | | | | - https://github.com/sprvCollaboration/soft_cosine |
 | | | | |
-| | | | https://github.com/SibaMishra/Clustering-Glossary-Terms-Extracted-from-Large-Sized-Software-Requirements-using-FastText |
 | | | | https://github.com/wendykan/DeepLearningMovies/blob/master/BagOfWords.py |
 | | | | |
+
+### Class Project
+
+| | | | |
+|-|-|-|-|
+| | | | |
+| | | | |
+| | | | |
+| | | | https://github.com/SibaMishra/Clustering-Glossary-Terms-Extracted-from-Large-Sized-Software-Requirements-using-FastText |
+
+
+
+### Paper with code
 
 | | | | |
 |-|-|-|-|
