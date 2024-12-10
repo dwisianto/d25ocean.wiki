@@ -1,5 +1,7 @@
 Welcome to the d25ocean wiki!
 
+- Python Package
+  - https://github.com/MichaelKim0407/tutorial-pip-package
 - [digital_ocean](https://www.digitalocean.com/)
   - [login](https://cloud.digitalocean.com/login)
 
