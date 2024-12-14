@@ -5,4 +5,4 @@
 - GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi) [sentiment](gen-sentiment) [cosine](gen-cosine)
 - DataFrame [utils](data-frame-utils)
 - Latex [pylatex](data-pylatex)
-- PythonLibrary textframe
+- textwink [textwink](textwink-library)
