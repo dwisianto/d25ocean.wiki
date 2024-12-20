@@ -6,4 +6,4 @@
 - DataFrame [utils](data-frame-utils)
 - Latex [pylatex](data-pylatex)
 - textwink [textwink](textwink-library)
-- docling [feature](docling-feature)
+- rag [rag](rag-lite) [docling](docling-feature) 
