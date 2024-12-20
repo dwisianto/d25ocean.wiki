@@ -1,7 +1,8 @@
 
 
 - write dataframe to sheet openpyxl
--
+- https://stackoverflow.com/questions/20461165/how-to-convert-index-of-a-pandas-dataframe-into-a-column
+- https://stackoverflow.com/questions/53218931/how-to-unnest-explode-a-column-in-a-pandas-dataframe-into-multiple-rows
 ```
 import pandas as pd
 from openpyxl import load_workbook
@@ -29,3 +30,7 @@ for r in dataframe_to_rows(df, index=False, header=True):
 # Save the workbook
 wb.save('output.xlsx')
 ```
+
+- https://stackoverflow.com/questions/70357118/openpyxl-dataframe-to-rows-onto-existing-sheet
+- ------- data frame explode ------
+- https://stackoverflow.com/questions/66001724/how-to-explode-pandas-dataframe-based-on-number-value-in-a-specific-column
