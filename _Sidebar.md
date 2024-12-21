@@ -6,5 +6,5 @@
 - GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi) [sentiment](gen-sentiment) [cosine](gen-cosine)
 - DataFrame [utils](data-frame-utils)
 - Latex [pylatex](data-pylatex)
-- textwink [textwink](textwink-library)
+- CaseStudy [textwink](textwink-library) [Companies](misc-companies)
 - rag [rag](rag-lite) [docling](docling-feature) 
