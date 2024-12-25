@@ -8,6 +8,8 @@ Welcome to the d25ocean wiki!
 
 ### Inspiration
 
+- Matching
+  - https://stackoverflow.com/questions/17740833/checking-fuzzy-approximate-substring-existing-in-a-longer-string-in-python
 - Sentiment Analysis
   - https://github.com/yangheng95/OmniGenBench/tree/master/omnigenome
   - https://github.com/yangheng95/PyABSA
