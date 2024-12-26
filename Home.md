@@ -9,6 +9,7 @@ Welcome to the d25ocean wiki!
 ### Inspiration
 
 - Matching
+  - https://en.wikipedia.org/wiki/Approximate_string_matching
   - https://chenli.ics.uci.edu/research/
   - https://flamingo.ics.uci.edu/releases/4.0/
   - https://stackoverflow.com/questions/17740833/checking-fuzzy-approximate-substring-existing-in-a-longer-string-in-python
