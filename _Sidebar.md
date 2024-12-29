@@ -10,3 +10,4 @@
 - Latex [pylatex](data-pylatex)
 - CaseStudy [textwink](textwink-library) [Companies](misc-companies)
 - rag [rag](rag-lite) [docling](docling-feature) 
+- ner [ner](ner-awesome)
