@@ -8,6 +8,14 @@ Welcome to the d25ocean wiki!
 
 ### Inspiration
 
+- Text Splitting
+```
+paragraphs = text.splitlines()
+for paragraph in paragraphs:
+    if paragraph:  # Skip empty lines
+        print(paragraph)
+```
+
 - Matching
   - https://en.wikipedia.org/wiki/Approximate_string_matching
   - https://chenli.ics.uci.edu/research/
