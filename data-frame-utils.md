@@ -35,6 +35,9 @@ wb.save('output.xlsx')
 - ------- data frame explode ------
 - https://stackoverflow.com/questions/66001724/how-to-explode-pandas-dataframe-based-on-number-value-in-a-specific-column
 
+
+### pandas dtype
+
 - To o create an empty Pandas DataFrame with specified column names and data types, you can use the following approach:
 ```
 import pandas as pd
@@ -52,3 +55,8 @@ df = pd.DataFrame(columns=schema.keys()).astype(schema)
 print(df)
 ```
 
+### pandas concat
+
+```
+
+```
