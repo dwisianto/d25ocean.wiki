@@ -34,3 +34,21 @@ wb.save('output.xlsx')
 - https://stackoverflow.com/questions/70357118/openpyxl-dataframe-to-rows-onto-existing-sheet
 - ------- data frame explode ------
 - https://stackoverflow.com/questions/66001724/how-to-explode-pandas-dataframe-based-on-number-value-in-a-specific-column
+
+- To o create an empty Pandas DataFrame with specified column names and data types, you can use the following approach:
+```
+import pandas as pd
+
+# Define the schema for your DataFrame
+schema = {
+    "Name": str,
+    "Age": int,
+    "City": str
+}
+
+# Create an empty DataFrame using the schema
+df = pd.DataFrame(columns=schema.keys()).astype(schema)
+
+print(df)
+```
+
