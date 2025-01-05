@@ -4,11 +4,14 @@
 - DOcean  [do24](digital-ocean-2024) [do25](digital-ocean-2025)
 - FastApi [fa24](fast-api-2024) [f-api25](fast-api-2025) 
 - Django
+
+- Report 
+  - Latex [pylatex](data-pylatex)
+  - Markdown
 - NLP [ner](ner-awesome) [simplification](nlp-simplification)
 - DataFrame [utils](data-frame-utils)
 - SKLearn [tfidf](sklearn-tfidf)
 - GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi) [sentiment](gen-sentiment) [cosine](gen-cosine)
-- Latex [pylatex](data-pylatex)
 - CaseStudy [textwink](textwink-library) [Companies](misc-companies)
 - rag [rag](rag-lite) [docling](docling-feature) 
 - awesome [awesome-world](awesome-world)
