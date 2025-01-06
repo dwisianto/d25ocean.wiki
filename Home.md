@@ -1,5 +1,7 @@
 Welcome to the d25ocean wiki!
 
+- Complete minimal example
+  - Minimum Valuable Protoype
 - Awesome Github Page
   - https://www.levels.fyi/heatmap/
 - Python Package
