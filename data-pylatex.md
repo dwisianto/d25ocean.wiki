@@ -93,4 +93,41 @@ if __name__ == "__main__":
     main_doc.generate_tex("main")
 ```
 
-###
+### Panda DataFrame
+
+```
+
+
+
+# - https://tex.stackexchange.com/questions/501260/df-to-latex-table-width-pylatex
+
+# Create a DataFrame
+import pandas as pd
+df = pd.DataFrame({'Name': ['John', 'Mary', 'Peter'],'Age': [20, 25, 30]})
+
+# pl
+from pylatex import Document, Section, Table, 
+from pylatex import Package as pyl_Package
+from pylatex import Command as pl_Command
+from pylatex.utils import NoEscape as pl_NoEscape
+
+
+# Create a LaTeX document
+doc = Document()
+doc.packages.append(pyl_Package('booktabs'))
+doc.packages.append(pyl_Package('hyperref'))
+
+
+# Add a section
+with doc.create(Section('Pandas DataFrame')):
+    # Create a table
+    with doc.create(Table(position='h!')) as table:
+        # Add the DataFrame to the table
+        table.add_caption('Example DataFrame')
+        table.append(pl_Command('centering'))
+        table.append(pl_NoEscape(df.to_latex(index=False)))
+
+# Generate the LaTeX file
+doc.generate_pdf('dataframe_table', clean_tex=True)
+
+```
