@@ -5,7 +5,7 @@
 - FastApi [fa24](fast-api-2024) [f-api25](fast-api-2025) 
 - Django
 - Report 
-  - Latex [pylatex](data-pylatex)
+  - Latex [packages](latex-packages) [pylatex](data-pylatex) 
   - Markdown
 - NLP [ner](ner-awesome) [simplification](nlp-simplification)
 - DataFrame [utils](data-frame-utils)
