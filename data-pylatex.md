@@ -131,3 +131,9 @@ with doc.create(Section('Pandas DataFrame')):
 doc.generate_pdf('dataframe_table', clean_tex=True)
 
 ```
+
+### Matplotlib
+
+
+```
+```
