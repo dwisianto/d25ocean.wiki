@@ -12,5 +12,7 @@
 - SKLearn [tfidf](sklearn-tfidf)
 - GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi) [sentiment](gen-sentiment) [cosine](gen-cosine)
 - CaseStudy [textwink](textwink-library) [Companies](misc-companies)
-- rag [rag](rag-lite) [docling](docling-feature) 
+- GPT
+  - llm [overview](llm-overview)
+  - rag [rag](rag-lite) [docling](docling-feature) 
 - awesome [awesome-world](awesome-world)
