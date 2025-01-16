@@ -8,6 +8,7 @@
   - Latex [packages](latex-packages) [pylatex](data-pylatex) 
   - Markdown
 - NLP [ner](ner-awesome) [simplification](nlp-simplification)
+  - [qa](qa-dataset)
 - DataFrame [utils](data-frame-utils)
 - SKLearn [tfidf](sklearn-tfidf)
 - GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi) [sentiment](gen-sentiment) [cosine](gen-cosine)
