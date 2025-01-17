@@ -2,6 +2,8 @@ Welcome to the d25ocean wiki!
 
 - Complete minimal example
   - Minimum Valuable Protoype
+  - https://brainly.com/question/23563336
+  - https://www.algebra.com/algebra/homework/Polynomials-and-rational-expressions/Polynomials-and-rational-expressions.faq.question.280398.html
 - https://en.wikipedia.org/wiki/Overlapping_markup
   - https://pittsburgh-neh-institute.github.io/Institute-Materials-2017/schedule/week_2/lmnl_syntax.html
 - Awesome Github Page
