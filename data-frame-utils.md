@@ -1,4 +1,9 @@
 
+# TOC
+
+- [to_markdown color](#to_markdown color)
+
+
 
 - write dataframe to sheet openpyxl
 - https://stackoverflow.com/questions/20461165/how-to-convert-index-of-a-pandas-dataframe-into-a-column
@@ -59,4 +64,27 @@ print(df)
 
 ```
 
+```
+
+### to_markdown color
+
+
+
+```
+
+import pandas as pd
+
+df = pd.DataFrame({'A': [1, 2, -3], 'B': [4, -5, 6]})
+
+# Apply styling to the DataFrame
+def color_negative_red(val):
+    color = 'red' if val < 0 else 'black'
+    return 'color: %s' % color
+
+styled_df = df.style.applymap(color_negative_red)
+
+# Convert the styled DataFrame to markdown
+markdown_table = styled_df.to_markdown()
+
+print(markdown_table)
 ```
