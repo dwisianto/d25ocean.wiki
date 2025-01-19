@@ -2,6 +2,7 @@
 # TOC
 
 - [to_markdown color](#to_markdown-color)
+  [to_html](#to_html-styled)
 
 
 
@@ -88,3 +89,7 @@ markdown_table = styled_df.to_markdown()
 
 print(markdown_table)
 ```
+
+### to_html styled
+
+- https://stackoverflow.com/questions/45664519/export-pandas-styled-table-to-image-file
