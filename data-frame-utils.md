@@ -3,9 +3,6 @@
 
 - [to_markdown color](#to_markdown-color)
   [to_html](#to_html-styled)
-
-
-
 - write dataframe to sheet openpyxl
 - https://stackoverflow.com/questions/20461165/how-to-convert-index-of-a-pandas-dataframe-into-a-column
 - https://stackoverflow.com/questions/53218931/how-to-unnest-explode-a-column-in-a-pandas-dataframe-into-multiple-rows
@@ -93,3 +90,4 @@ print(markdown_table)
 ### to_html styled
 
 - https://stackoverflow.com/questions/45664519/export-pandas-styled-table-to-image-file
+- https://stackoverflow.com/questions/35634238/how-to-save-a-pandas-dataframe-table-as-a-png
