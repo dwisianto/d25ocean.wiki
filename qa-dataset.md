@@ -1,3 +1,4 @@
 - https://github.com/ad-freiburg/large-qa-datasets
+- https://github.com/sebastianruder/NLP-progress/blob/master/english/question_answering.md#sharc
 - https://scholar.google.com/citations?user=NQxezzMAAAAJ&hl=it
   - https://wires.onlinelibrary.wiley.com/doi/full/10.1002/widm.1389 
