@@ -4,6 +4,8 @@
 - DOcean  [do24](digital-ocean-2024) [do25](digital-ocean-2025)
 - FastApi [fa24](fast-api-2024) [f-api25](fast-api-2025) 
 - Django
+- Python
+  - [python-virtualenv](python-virtualenv)
 - Report 
   - Latex [packages](latex-packages) [pylatex](data-pylatex) 
   - Markdown
