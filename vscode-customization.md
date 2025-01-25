@@ -11,9 +11,16 @@
 ### Settings.json
 
 
-
 ### Cmd
 
 - cmd+P
 - #
 - > 
+
+
+### Python
+
+- https://stackoverflow.com/questions/54106071/how-can-i-set-up-a-virtual-environment-for-python-in-visual-studio-code
+
+
+
