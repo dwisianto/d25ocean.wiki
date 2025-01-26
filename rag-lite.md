@@ -1,0 +1,7 @@
+- https://www.reddit.com/r/Rag/
+- https://www.reddit.com/r/DSPy/
+- https://pypi.org/project/llama-index/
+-
+- https://github.com/ZhengRui/minRAG
+- https://github.com/NirDiamant/RAG_Techniques
+- 
