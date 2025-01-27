@@ -1,7 +1,22 @@
 - https://www.reddit.com/r/Rag/
 - https://www.reddit.com/r/DSPy/
-- https://pypi.org/project/llama-index/
 -
 - https://github.com/ZhengRui/minRAG
 - https://github.com/NirDiamant/RAG_Techniques
 - 
+
+## LLamaIndex
+
+- https://docs.llamaindex.ai/en/stable/
+- https://pypi.org/project/llama-index/
+- https://docs.llamaindex.ai/en/stable/understanding/putting_it_all_together/q_and_a/#semantic-search
+
+```
+from llama_index.core import VectorStoreIndex, SimpleDirectoryReader
+
+documents = SimpleDirectoryReader("data").load_data()
+index = VectorStoreIndex.from_documents(documents)
+query_engine = index.as_query_engine()
+response = query_engine.query("What did the author do growing up?")
+print(response)
+```
