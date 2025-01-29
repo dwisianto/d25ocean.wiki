@@ -1,0 +1,3 @@
+- https://www.youtube.com/watch?v=5EmRZcJIfnw
+- https://github.com/HKUDS/LightRAG
+- https://github.com/HKUDS/minirag
