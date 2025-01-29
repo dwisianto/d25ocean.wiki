@@ -17,5 +17,5 @@
 - CaseStudy [textwink](textwink-library) [Companies](misc-companies)
 - GPT
   - llm [overview](llm-overview)
-  - rag [rag](rag-lite) [docling](docling-feature) 
+  - rag [rag](rag-lite) [docling](docling-feature) - kg [rag](rag-kg)
 - awesome [awesome-world](awesome-world)
