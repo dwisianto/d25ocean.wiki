@@ -14,6 +14,21 @@ instead of the desired TCP *:11434 (LISTEN)
     nano /opt/homebrew/opt/ollama/homebrew.mxcl.ollama.plist
 ```
 
+```
+<key>EnvironmentVariables</key>
+<dict>
+    <key>OLLAMA_HOST</key>
+    <string>0.0.0.0</string>
+</dict>
+```
+1. Restart ollama via brew services ```brew services restart ollama```
+
+On checking the open ports again it's now listed as desired TCP *:11434 (LISTEN)
+Checking Tailscale admin page > machines (mac mini) > 'services' and port 11434 is now listed.
+
+
+
+
 ## LightRAG
 
 - https://www.youtube.com/watch?v=5EmRZcJIfnw
