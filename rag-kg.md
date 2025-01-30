@@ -1,4 +1,16 @@
+##
+
 - https://www.youtube.com/watch?v=5EmRZcJIfnw
 - https://github.com/HKUDS/LightRAG
 - https://github.com/HKUDS/minirag
 - https://github.com/gusye1234/nano-graphrag
+
+
+## vision language model
+
+- https://wenhuchen.github.io/index.html
+- longrag
+
+- 
+
+https://github.com/trustgraph-ai/trustgraph
