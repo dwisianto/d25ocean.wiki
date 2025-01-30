@@ -27,6 +27,11 @@ On checking the open ports again it's now listed as desired TCP *:11434 (LISTEN)
 Checking Tailscale admin page > machines (mac mini) > 'services' and port 11434 is now listed.
 
 
+1. stop the ollama application;
+1. run launchctl setenv OLLAMA_HOST "0.0.0.0"
+1. restart ollama
+1. check in ~/.ollama/logs to see if "Listening on [::]:11434" is in one of the log files
+
 
 
 ## LightRAG
