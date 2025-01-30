@@ -11,6 +11,8 @@
 - https://wenhuchen.github.io/index.html
 - longrag
 
-- 
+- https://github.com/trustgraph-ai/trustgraph
+- https://github.com/FutureClubNL/RAGMeUp
+- https://baseai.dev/learn/configure-pipe
 
-https://github.com/trustgraph-ai/trustgraph
+- https://github.com/vectara/hallucination-leaderboard
