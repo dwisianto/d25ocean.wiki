@@ -1,4 +1,7 @@
-##
+## OLLAMA
+
+- https://github.com/ollama/ollama/issues/3581
+
 
 - https://www.youtube.com/watch?v=5EmRZcJIfnw
 - https://github.com/HKUDS/LightRAG
