@@ -19,4 +19,5 @@
   - llm [overview](llm-overview)
   - rag [rag](rag-lite) [docling](docling-feature) 
   - cot [cot](rag-cot) - kg [rag](rag-kg)
+  - prompt [dsp](prompt-dsp)
 - awesome [awesome-world](awesome-world)
