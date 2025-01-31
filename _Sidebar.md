@@ -2,7 +2,7 @@
   - DOcean  [do24](digital-ocean-2024) [do25](digital-ocean-2025)
   - Shell
   - VSCode [customization](vscode-customization)
-  - Git [git](git-routines)
+  - Git [routine](git-routines)
   - Docker 
   - awesome [awesome-world](awesome-world)
 - FastApi [fa24](fast-api-2024) [f-api25](fast-api-2025) 
