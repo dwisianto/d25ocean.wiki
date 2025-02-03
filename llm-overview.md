@@ -9,3 +9,6 @@
 
 - agent
   - https://www.youtube.com/watch?v=bHn4dLJYIqE
+- Framework
+  - https://github.com/Pravko-Solutions/FlashLearn
+
