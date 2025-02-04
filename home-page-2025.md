@@ -3,6 +3,16 @@
 -[10k.pdf](https://github.com/user-attachments/files/18271711/10k.pdf)
 - Latex
   - https://texdoc.org/serve/latexdiff/0
+  - https://www.tug.org/mactex/
+  - https://www.tug.org/texlive/
+  - https://www.overleaf.com/learn/how-to/Writing_Markdown_in_LaTeX_Documents
+  - https://anorien.csc.warwick.ac.uk/mirrors/CTAN/macros/generic/markdown/markdown.html
+  - sudo tlmgr install <a-package>
+  - sudo tlmgr update --all
+  - sudo tlmgr update --self
+  - https://tex.stackexchange.com/questions/516604/how-to-enable-shell-escape-or-write18-visual-studio-code-latex-workshop
+  - brew install --cask tex-live-utility
+  - https://sourabhbajaj.com/mac-setup/LaTeX/
   - https://github.com/pehcy/ode-notes-latex
 - Prompt
 - RAG
