@@ -23,3 +23,32 @@
   - https://github.com/Pravko-Solutions/FlashLearn
   - 
 
+# 10 Must-Read RAG Papers from January 2025
+
+
+```
+We have compiled a list of 10 research papers on RAG published in January. If you're interested in learning about the developments happening in RAG, you'll find these papers insightful.
+
+Out of all the papers on RAG published in January, these ones caught our eye:
+
+    GraphRAG: This paper talks about a novel extension of RAG that integrates graph-structured data to improve knowledge retrieval and generation.
+
+    MiniRAG: This paper covers a lightweight RAG system designed for Small Language Models (SLMs) in resource-constrained environments.
+
+    VideoRAG: This paper talks about the VideoRAG framework that dynamically retrieves relevant videos and leverages both visual and textual information.
+
+    SafeRAG: This paper talks covers the benchmark designed to evaluate the security vulnerabilities of RAG systems against adversarial attacks.
+
+    Agentic RAG: This paper covers Agentic RAG, which is the fusion of RAG with agents, improving the retrieval process with decision-making and reasoning capabilities.
+
+    TrustRAG: This is another paper that covers a security-focused framework designed to protect Retrieval-Augmented Generation (RAG) systems from corpus poisoning attacks.
+
+    Enhancing RAG: Best Practices: This study explores key design factors influencing RAG systems, including query expansion, retrieval strategies, and In-Context Learning.
+
+    Chain of Retrieval Augmented Generation: This paper covers the CoRG technique that improves RAG by iteratively retrieving and reasoning over the information before generating an answer.
+
+    Fact, Fetch and Reason: This paper talks about a high-quality evaluation dataset called FRAMES, designed to evaluate LLMs' factuality, retrieval, and reasoning in end-to-end RAG scenarios.
+
+    LONG****2 RAG: LONG2RAG is a new benchmark designed to evaluate RAG systems on long-context retrieval and long-form response generation.
+```
+
