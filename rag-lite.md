@@ -1,5 +1,7 @@
 # RAG
 
+- https://github.com/Emissary-Tech/legit-rag
+
 - https://www.reddit.com/r/Rag/
 - https://www.reddit.com/r/DSPy/
 - https://github.com/NirDiamant/RAG_Techniques
