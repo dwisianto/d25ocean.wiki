@@ -9,6 +9,7 @@
   - Django
 - Python
   - [python-virtualenv](python-virtualenv)
+  - [python-datetime](python-datetime)
 - Report 
   - Latex [packages](latex-packages) [pylatex](data-pylatex) 
   - Markdown
