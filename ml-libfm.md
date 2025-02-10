@@ -14,3 +14,4 @@
 -
 [TFIDFrec.pdf](https://github.com/user-attachments/files/18727214/TFIDFrec.pdf)
 - https://www.semanticscholar.org/paper/TopFilter%3A-An-Approach-to-Recommend-Relevant-GitHub-Rocco-Ruscio/e14d3200973e1a6a8dad2552286fdd4e53d90831
+- TF = if a topic was mentioned for a repo, IDF = the rate of repos with this tag
