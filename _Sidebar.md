@@ -15,7 +15,9 @@
 - NLP [ner](ner-awesome) [simplification](nlp-simplification)
   - [qa](qa-dataset)
 - DataFrame [utils](data-frame-utils)
-- SKLearn [tfidf](sklearn-tfidf)
+- ML
+  - SKLearn [tfidf](sklearn-tfidf)
+  - Libfm [libfm](ml-libfm)
 - GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi) [sentiment](gen-sentiment) [cosine](gen-cosine)
 - CaseStudy [textwink](textwink-library) [Companies](misc-companies)
 - GPT
