@@ -2,6 +2,8 @@
 - https://github.com/DataOmbudsman/incdbscan
 - 
 
+
+TF-IDF Vectorization: The text documents are first processed using TF-IDF to convert them into numerical vectors. TF-IDF measures the importance of words in a document relative to a collection of documents (corpus). It assigns higher weights to words that are frequent in a document but rare in the corpus, and lower weights to common words. Scikit-learn's TfidfVectorizer can be used for this purpose.
 ```
 from sklearn.feature_extraction.text import TfidfVectorizer
 
@@ -17,6 +19,8 @@ tfidf_matrix = vectorizer.fit_transform(corpus)
 print(tfidf_matrix.toarray()
 ```
 
+    DBSCAN Clustering: DBSCAN (Density-Based Spatial Clustering of Applications with Noise) is a clustering algorithm that groups together data points that are closely packed together, marking as outliers points that lie alone in low-density regions. It requires two parameters: eps (the maximum distance between two samples for them to be considered as in the same neighborhood) and min_samples (the minimum number of samples in a neighborhood for a point to be considered as a core point). 
+
 ```
 from sklearn.cluster import DBSCAN
 
@@ -24,6 +28,8 @@ dbscan = DBSCAN(eps=0.5, min_samples=2)
 clusters = dbscan.fit_predict(tfidf_matrix)
 print(clusters)
 ```
+
+Interpretation: The fit_predict method returns an array of cluster labels, where -1 indicates noise or outliers. Documents with the same cluster label are considered to be semantically similar based on their TF-IDF representations. 
 
 ```
 import numpy as np
