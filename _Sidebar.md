@@ -15,7 +15,7 @@
   - Markdown
 - NLP [ner](ner-awesome) [simplification](nlp-simplification)
   - [qa](qa-dataset)
-- DataFrame [utils](data-frame-utils)
+- DataFrame [utils](data-frame-utils) - [gen](data-frame-build)
 - ML
   - SKLearn [tfidf](sklearn-tfidf)
   - Libfm [libfm](ml-libfm)
