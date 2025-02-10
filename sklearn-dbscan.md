@@ -1,6 +1,6 @@
 
 - https://github.com/DataOmbudsman/incdbscan
-- 
+- https://stackoverflow.com/questions/58602494/how-does-cosine-metric-works-in-sklearns-clustering-algorithoms
 
 
 TF-IDF Vectorization: The text documents are first processed using TF-IDF to convert them into numerical vectors. TF-IDF measures the importance of words in a document relative to a collection of documents (corpus). It assigns higher weights to words that are frequent in a document but rare in the corpus, and lower weights to common words. Scikit-learn's TfidfVectorizer can be used for this purpose.
