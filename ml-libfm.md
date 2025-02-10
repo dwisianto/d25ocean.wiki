@@ -12,3 +12,5 @@
 - https://eigentaste.berkeley.edu/dataset/
 - https://www.kaggle.com/datasets/mahoora00135/flights
 -
+[TFIDFrec.pdf](https://github.com/user-attachments/files/18727214/TFIDFrec.pdf)
+- https://www.semanticscholar.org/paper/TopFilter%3A-An-Approach-to-Recommend-Relevant-GitHub-Rocco-Ruscio/e14d3200973e1a6a8dad2552286fdd4e53d90831
