@@ -1,6 +1,7 @@
 
 
 - https://github.com/khanhnamle1994/movielens
+- https://github.com/Nikhil22/netflix-style-recommender/blob/master/movie_recommender.py
 - 
 -
 - https://medium.com/kaggle-blog/viva-libfm-steffen-rendle-on-how-he-won-the-grockit-challenge-f5739ccdd96
