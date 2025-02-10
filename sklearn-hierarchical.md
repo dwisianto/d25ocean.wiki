@@ -5,3 +5,6 @@
 - 
 - Plotting
 - https://scikit-learn.org/stable/auto_examples/cluster/plot_agglomerative_dendrogram.html
+
+- agglomorative
+- hierarchical
