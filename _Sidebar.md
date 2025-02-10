@@ -17,7 +17,7 @@
   - [qa](qa-dataset)
 - DataFrame [utils](data-frame-utils) - [gen](data-frame-build)
 - ML
-  - SKLearn [tfidf](sklearn-tfidf)
+  - SKLearn [tfidf](sklearn-tfidf) [dbscan](sklearn-dbscan)
   - Libfm [libfm](ml-libfm)
 - GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi) [sentiment](gen-sentiment) [cosine](gen-cosine)
 - CaseStudy [textwink](textwink-library) [Companies](misc-companies)
