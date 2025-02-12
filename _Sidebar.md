@@ -13,6 +13,7 @@
 - Report 
   - Latex [packages](latex-packages) [pylatex](data-pylatex) 
   - Markdown
+  - tikz [tex-tikz](tex-tikz)
 - NLP [ner](ner-awesome) [simplification](nlp-simplification)
   - [qa](qa-dataset)
 - DataFrame [utils](data-frame-utils) - [gen](data-frame-build)
