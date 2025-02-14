@@ -13,6 +13,7 @@
 - Report 
   - Latex [packages](latex-packages) [pylatex](data-pylatex) 
   - Markdown
+  - bibliography [tex-bib](tex-bib)
   - tikz [tex-tikz](tex-tikz)
 - NLP [ner](ner-awesome) [simplification](nlp-simplification)
   - [qa](qa-dataset)
