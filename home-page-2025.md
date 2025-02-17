@@ -21,7 +21,7 @@
 - DSP
 - Skill
   - https://github.com/Pravko-Solutions/FlashLearn
-  - 
+  - https://www.nathanieldake.com/index.html
 
 # 10 Must-Read RAG Papers from January 2025
 
