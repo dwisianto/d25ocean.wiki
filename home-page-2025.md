@@ -52,3 +52,9 @@ Out of all the papers on RAG published in January, these ones caught our eye:
     LONG****2 RAG: LONG2RAG is a new benchmark designed to evaluate RAG systems on long-context retrieval and long-form response generation.
 ```
 
+
+## 2025-02-25
+
+- https://github.com/Future-House/paper-qa
+- https://github.com/explodinggradients/ragas
+
