@@ -1,4 +1,9 @@
 
+
+## Feb
+- Bedrock
+  - https://www.youtube.com/watch?v=hnyDDfo8e9Q
+  - 
 - 10k
 -[10k.pdf](https://github.com/user-attachments/files/18271711/10k.pdf)
 - Latex
