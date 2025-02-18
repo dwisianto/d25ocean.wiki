@@ -2,6 +2,8 @@
 
 ## Feb
 - Bedrock
+  - https://www.youtube.com/watch?v=ab1mbj0acDo&t=238s
+  - https://www.youtube.com/watch?v=2L_XE6g3atI
   - https://www.youtube.com/watch?v=hnyDDfo8e9Q
   - https://www.youtube.com/watch?v=_vdK5PgcNvc&list=PLhr1KZpdzukfmv7jxvB0rL8SWoycA9TIM
   - 
