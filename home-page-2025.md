@@ -3,6 +3,7 @@
 ## Feb
 - Bedrock
   - https://www.youtube.com/watch?v=hnyDDfo8e9Q
+  - https://www.youtube.com/watch?v=_vdK5PgcNvc&list=PLhr1KZpdzukfmv7jxvB0rL8SWoycA9TIM
   - 
 - 10k
 -[10k.pdf](https://github.com/user-attachments/files/18271711/10k.pdf)
