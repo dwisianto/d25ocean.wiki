@@ -1,0 +1,1 @@
+- https://www.reddit.com/r/Neo4j/comments/1en76r1/ways_and_tools_to_generate_the_cypher_from_plain/
