@@ -28,3 +28,4 @@
   - rag [rag](rag-lite) [docling](docling-feature) 
   - cot [cot](rag-cot) - kg [rag](rag-kg)
   - prompt [dsp](prompt-dsp)
+  - kg [cypher](kg-cypher)
