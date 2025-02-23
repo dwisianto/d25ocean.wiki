@@ -11,4 +11,6 @@
   - https://www.youtube.com/watch?v=bHn4dLJYIqE
 - Framework
   - https://github.com/Pravko-Solutions/FlashLearn
+- Prompt
+  - https://aclanthology.org/2024.emnlp-main.1185/
 
