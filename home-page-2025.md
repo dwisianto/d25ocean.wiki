@@ -67,4 +67,7 @@ Out of all the papers on RAG published in January, these ones caught our eye:
 
 - https://github.com/Future-House/paper-qa
 - https://github.com/explodinggradients/ragas
+- https://github.com/Future-House/paper-qa
+
+## 2025-03
 
