@@ -2,7 +2,7 @@
 
 ## Feb
 - Aws
-  - 
+  - https://github.com/amazon-science/tabsyn
 - Bedrock
   - https://www.youtube.com/watch?v=ab1mbj0acDo&t=238s
   - https://www.youtube.com/watch?v=2L_XE6g3atI
