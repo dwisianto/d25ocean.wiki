@@ -1,13 +1,4 @@
 
-## March
-
-
-- Serves as a subject matter expert in the science of text analytics and machine learning and advises and/or consults with both internal and external stakeholders on issues concerning text analytics, artificial intelligence and machine learning.
-- Conducts quantitative and qualitative analyses and evaluations using a wide variety of commercial and SEC databases to identify risk metrics, potential fraud and issues that might affect the securities trading functions of the free market.
-- Provides expert feedback and advice to others within DERA and across the Commission on projects that utilize advanced quantitative techniques including text analytics, artificial intelligence and machine learning.
-- Manages and leads numerous parallel projects, supports project activity with financial and analytical expertise and technical guidance to ensure program goals are met within the Office of Data Science.
-- Conducts projects as a recognized analytical expert and technical advisor to agency management and customers.
-- Manages data and risk initiatives to include the preparation and use of unusually complex datasets and the design and development of state-of-the-art technical applications in support of Commission initiatives.
 
 
 ## Feb
@@ -22,6 +13,15 @@
 - https://victordibia.com/neuralqa/
 - https://github.com/GiacomoLeoneMaria?tab=repositories
 
+### Description
+
+
+- Serves as a subject matter expert in the science of text analytics and machine learning and advises and/or consults with both internal and external stakeholders on issues concerning text analytics, artificial intelligence and machine learning.
+- Conducts quantitative and qualitative analyses and evaluations using a wide variety of commercial and SEC databases to identify risk metrics, potential fraud and issues that might affect the securities trading functions of the free market.
+- Provides expert feedback and advice to others within DERA and across the Commission on projects that utilize advanced quantitative techniques including text analytics, artificial intelligence and machine learning.
+- Manages and leads numerous parallel projects, supports project activity with financial and analytical expertise and technical guidance to ensure program goals are met within the Office of Data Science.
+- Conducts projects as a recognized analytical expert and technical advisor to agency management and customers.
+- Manages data and risk initiatives to include the preparation and use of unusually complex datasets and the design and development of state-of-the-art technical applications in support of Commission initiatives.
 
 
 ## Feb
@@ -87,3 +87,7 @@ Out of all the papers on RAG published in January, these ones caught our eye:
 ```
 
 
+# GPT
+
+- https://github.com/dabochen/spreadsheet-is-all-you-need
+- 
