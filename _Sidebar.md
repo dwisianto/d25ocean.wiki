@@ -25,6 +25,7 @@
 - CaseStudy [textwink](textwink-library) [Companies](misc-companies)
 - GPT
   - llm [overview](llm-overview)
+  - nano [gpt-nano](llm-gpt-nano)
   - rag [rag](rag-lite) [docling](docling-feature) 
   - cot [cot](rag-cot) - kg [rag](rag-kg)
   - prompt [dsp](prompt-dsp)
