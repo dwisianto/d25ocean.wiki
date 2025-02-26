@@ -7,10 +7,10 @@
 
 ## Pip Requirements
 
-- [torch](https://pypi.org/project/torch/)
-- [numpy](https://pypi.org/project/numpy/)
-- [transformers](https://pypi.org/project/transformers/)
-- [datasets](https://pypi.org/project/datasets/)
-- [tiktoken](https://pypi.org/project/tiktoken/) 
-- [wandb](https://pypi.org/project/wandb/) 
-- [tqdm](https://pypi.org/project/tqdm/)
+- torch [pypi](https://pypi.org/project/torch/)
+- numpy [pypi](https://pypi.org/project/numpy/)
+- transformers [pypi](https://pypi.org/project/transformers/)
+- datasets [pypi](https://pypi.org/project/datasets/) [gh](https://github.com/huggingface/datasets)
+- tiktoken [pypi](https://pypi.org/project/tiktoken/) 
+- wandb [pypi](https://pypi.org/project/wandb/) 
+- tqdm [pypi](https://pypi.org/project/tqdm/)
