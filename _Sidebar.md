@@ -24,7 +24,7 @@
 - GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi) [sentiment](gen-sentiment) [cosine](gen-cosine)
 - CaseStudy [textwink](textwink-library) [Companies](misc-companies)
 - GPT 
-  - [llm-routine](llm-routine)
+  - llm - [routine](llm-routine) - [agent](llm-agent)
   - llm [overview](llm-overview) - autogen [autogen](llm-autogen)
   - nano [gpt-nano](llm-gpt-nano) 
   - rag [rag](rag-lite) - [docling](docling-feature) 
