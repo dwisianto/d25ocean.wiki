@@ -7,6 +7,10 @@
 - https://github.com/NirDiamant/RAG_Techniques
 - https://github.com/FutureClubNL/RAGMeUp
 - https://github.com/ZhengRui/minRAG
+- GraphRAG
+  - https://github.com/gusye1234/nano-graphrag
+  - https://github.com/circlemind-ai/fast-graphrag
+  - https://github.com/neo4j/neo4j-graphrag-python
 
 ## LLamaIndex
 
