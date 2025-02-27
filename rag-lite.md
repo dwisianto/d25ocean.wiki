@@ -14,6 +14,7 @@
   - https://github.com/karthik-codex/Autogen_GraphRAG_Ollama?tab=readme-ov-file
 - DiffBot
   - https://github.com/neo4j-labs/llm-graph-builder
+  - https://neo4j.com/labs/genai-ecosystem/llm-graph-builder/
 
 ## LLamaIndex
 
