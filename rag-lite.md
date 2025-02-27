@@ -11,6 +11,9 @@
   - https://github.com/gusye1234/nano-graphrag
   - https://github.com/circlemind-ai/fast-graphrag
   - https://github.com/neo4j/neo4j-graphrag-python
+  - https://github.com/karthik-codex/Autogen_GraphRAG_Ollama?tab=readme-ov-file
+- DiffBot
+  - https://github.com/neo4j-labs/llm-graph-builder
 
 ## LLamaIndex
 
