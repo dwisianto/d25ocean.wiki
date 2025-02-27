@@ -23,10 +23,11 @@
   - Libfm [libfm](ml-libfm)
 - GenSim [tfidf](gen-sim-tfidf) [lsi](gen-sim-lsi) [sentiment](gen-sentiment) [cosine](gen-cosine)
 - CaseStudy [textwink](textwink-library) [Companies](misc-companies)
-- GPT
+- GPT 
+  - [llm-routine](llm-routine)
   - llm [overview](llm-overview) - autogen [autogen](llm-autogen)
-  - nano [gpt-nano](llm-gpt-nano)
-  - rag [rag](rag-lite) [docling](docling-feature) 
+  - nano [gpt-nano](llm-gpt-nano) 
+  - rag [rag](rag-lite) - [docling](docling-feature) 
   - cot [cot](rag-cot) - kg [rag](rag-kg)
   - prompt [dsp](prompt-dsp)
   - kg [cypher](kg-cypher)
