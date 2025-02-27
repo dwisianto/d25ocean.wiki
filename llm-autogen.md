@@ -1,6 +1,9 @@
 
 - Survey
 - [AutoGen LangGraph CrewAI Flowise](https://www.youtube.com/watch?v=NjOj5mkytvw)
+  - CrewAI
+  - LangSmith - LangChain
+  -  
 -
 - https://www.youtube.com/watch?v=CCXQqzFN3og
 - https://www.youtube.com/watch?v=CCXQqzFN3og
