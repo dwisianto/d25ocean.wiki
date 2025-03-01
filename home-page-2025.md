@@ -2,6 +2,13 @@
 
 
 ## Feb
+
+## 2025-02-28
+
+- PdF
+  - https://github.com/stanfordnlp/string2string
+  - pyalign
+
 ## 2025-02-25
 
 - https://github.com/Future-House/paper-qa
