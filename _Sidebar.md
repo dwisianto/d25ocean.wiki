@@ -33,5 +33,7 @@
   - kg [cypher](kg-cypher)
 - PDF Extraction
   - pdf to md and md to json [markdown](md-to-json)
+  - pdfx [pdfx-lib](pdfx-libs)
+
   
 
