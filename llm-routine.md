@@ -1,42 +1,53 @@
 
 ```
+#!/bin/bash
 
-ng_home=$(pwd -P)
-ng_name=$(basename ${ng_home})
-ng(){
+dl_home=$(pwd -P)
+dl_name=$(basename ${dl_home})
+dl_time=$(date +"%y%m%d")
+dl_acd_raw=ipy311
+dl_pip_req=dl.txt
+dl_(){
     echo """
-    ng_home : ${ng_home}
-    ng_name : ${ng_name}
+    dl_home : ${dl_home}
+    dl_name : ${dl_name}
+    dl_time : ${dl_time}
     """
 }
 
-
-ng_acd_raw='py310'
-ng_acd_s="conda create --name ${ng_name} --clone ${ng_acd_raw}"
-ng_acd_(){ echo ${ng_acd_s} ; }
-ng_acd__(){ eval ${ng_acd_s} ; } 
+#
+#
+#
+dl_acd_s="conda create --name ${dl_name} --clone ${dl_acd_raw}"
+dl_acd(){ 
+    x=dl_name && echo ${x}: ${!x}
+    x=dl_acd_raw && echo ${x}: ${!x}
+}
+dl_acd_(){ echo ${dl_acd_s} ; }
+dl_acd__(){ eval ${dl_acd_s} ; } 
 
 # conda activate
-ng_acd1_x="conda activate ${ng_name}"
-ng_acd1(){ echo ${ng_acd1_x} ; }
-ng_acd1_(){ echo ${ng_acd1_x} ; }
-ng_acd1__(){ eval ${ng_acd1_x} ; }
+dl_acd1_x="conda activate ${dl_name}"
+dl_acd1(){ echo ${dl_acd1_x} ; }
+dl_acd1_(){ echo ${dl_acd1_x} ; }
+dl_acd1__(){ eval ${dl_acd1_x} ; }
 
 # conda deactivate
-ng_acd0_x="conda deactivate"
-ng_acd0(){ echo ${ng_acd0_x} ; }
-ng_acd0_(){ echo ${ng_acd0_x} ; }
-ng_acd0__(){ eval ${ng_acd0_x} ; }
+dl_acd0_x="conda deactivate"
+dl_acd0(){ echo ${dl_acd0_x} ; }
+dl_acd0_(){ echo ${dl_acd0_x} ; }
+dl_acd0__(){ eval ${dl_acd0_x} ; }
 
+#
 # conda install pip
-ng_pip_r="pip install -r ng_requirements.txt"
-ng_pip(){ 
+#
+dl_pip_r="pip install -r ${dl_pip_req}"
+dl_pip(){ 
     echo """
     which pip : $(which pip)
     """
+    x=dl_pip_req && echo ${x}: ${!x}
 }
-ng_pip_(){ echo ${ng_pip_r} ; }
-ng_pip__(){ eval ${ng_pip_r} ; } 
-
-
+dl_pip_(){ echo ${dl_pip_r} ; }
+dl_pip__(){ eval ${dl_pip_r} ; } 
 ```
