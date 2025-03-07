@@ -1,6 +1,7 @@
 
 
-
+- https://arxiv.org/html/2408.09869v2
+- docling
 - [parsemypdf](https://github.com/genieincodebottle/parsemypdf)
 
 
