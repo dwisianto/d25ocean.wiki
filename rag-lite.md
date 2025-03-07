@@ -1,7 +1,8 @@
 # RAG
 
+- 10_rag_papers_you_should_read_from_february_2025
+  - https://www.reddit.com/r/Rag/comments/1j4r4wj/10_rag_papers_you_should_read_from_february_2025/
 - https://github.com/Emissary-Tech/legit-rag
-
 - https://www.reddit.com/r/Rag/
 - https://www.reddit.com/r/DSPy/
 - https://github.com/NirDiamant/RAG_Techniques
