@@ -1,2 +1,4 @@
 - LangChain - LangGraph
 - [Graph](https://www.youtube.com/watch?v=qAF1NjEVHhY)
+- HuggingFace
+- [agent-course](https://huggingface.co/learn/agents-course/en/unit0/introduction)
