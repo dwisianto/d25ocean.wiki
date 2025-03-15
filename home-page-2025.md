@@ -105,4 +105,5 @@ Out of all the papers on RAG published in January, these ones caught our eye:
 - https://github.com/tom-doerr/awesome-dspy
 - awesome langchain
 - https://gist.github.com/fsndzomga?direction=desc&sort=updated
+- https://github.com/rahmansahinler1/doclink
 
