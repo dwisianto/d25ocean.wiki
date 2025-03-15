@@ -97,4 +97,11 @@ Out of all the papers on RAG published in January, these ones caught our eye:
 # GPT
 
 - https://github.com/dabochen/spreadsheet-is-all-you-need
-- 
+
+## Chess
+
+- smolagents
+- dspy
+- https://github.com/tom-doerr/awesome-dspy
+- awesome langchain
+
