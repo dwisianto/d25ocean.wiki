@@ -40,7 +40,7 @@ for paragraph in paragraphs:
 
 ### March
 
-- dspy
+- [dspy](https://github.com/stanfordnlp/dspy)
   - litellm: [7907](https://github.com/stanfordnlp/dspy/issues/7907)
   - [273](https://github.com/stanfordnlp/dspy/issues/273)
 - 
