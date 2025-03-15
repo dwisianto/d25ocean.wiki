@@ -105,6 +105,8 @@ Out of all the papers on RAG published in January, these ones caught our eye:
 - https://github.com/tom-doerr/awesome-dspy
 - awesome langchain
 - https://gist.github.com/fsndzomga?direction=desc&sort=updated
-- https://github.com/rahmansahinler1/doclink
 - https://doclink.io/
+  - https://www.reddit.com/r/Rag/comments/1j372mg/doclink_opensource_rag_app_to_chat_with_your/
+  - https://github.com/rahmansahinler1/doclink
+- one
 
