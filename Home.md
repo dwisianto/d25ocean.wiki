@@ -36,3 +36,12 @@ for paragraph in paragraphs:
   - https://github.com/yangheng95/PyABSA
 - https://github.com/AndrewNgo-ini/agentic_rag
   - A fully custom chatbot built with Agentic RAG (Retrieval-Augmented Generation), combining OpenAI models with a local knowledge base for accurate, context-aware, and explainable responses. Features a lightweight, dependency-free frontend and a streamlined FastAPI backend for complete control and simplicity. 
+
+
+### March
+
+- dspy
+  - litellm: [7907](https://github.com/stanfordnlp/dspy/issues/7907)
+  - [273](https://github.com/stanfordnlp/dspy/issues/273)
+- 
+
