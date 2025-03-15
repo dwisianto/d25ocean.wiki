@@ -105,6 +105,7 @@ Out of all the papers on RAG published in January, these ones caught our eye:
   - https://github.com/tom-doerr/awesome-dspy
   - https://gist.github.com/fsndzomga?direction=desc&sort=updated
   - https://github.com/fsndzomga
+  - https://github.com/fsndzomga/chess_tournament_nebius_dspy?tab=readme-ov-file
 - awesome langchain
 - https://doclink.io/
   - https://www.reddit.com/r/Rag/comments/1j372mg/doclink_opensource_rag_app_to_chat_with_your/
