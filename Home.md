@@ -43,6 +43,7 @@ for paragraph in paragraphs:
 - [dspy.ai](https://dspy.ai/) - [dspy](https://github.com/stanfordnlp/dspy)
   - litellm: [7907](https://github.com/stanfordnlp/dspy/issues/7907)
   - [273](https://github.com/stanfordnlp/dspy/issues/273)
+  - sqlite-error:[7825](https://github.com/stanfordnlp/dspy/issues/7825)
 ```
 mixtral = dspy.OpenAI(
     model="mistralai/Mixtral-8x7B-Instruct-v0.1",
