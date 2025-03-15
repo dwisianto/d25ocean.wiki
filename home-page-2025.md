@@ -109,4 +109,26 @@ Out of all the papers on RAG published in January, these ones caught our eye:
   - https://www.reddit.com/r/Rag/comments/1j372mg/doclink_opensource_rag_app_to_chat_with_your/
   - https://github.com/rahmansahinler1/doclink
 - one
+```
+
+
+    Backend: FastAPI
+
+    Database: PostgreSQL for document storage
+
+    Vector search: FAISS for efficient indexing
+
+    Embeddings: OpenAI's embedding models
+
+    Frontend: Next.js Bootstrap & Custom CSS JavaScript
+
+    Caching: Redis
+
+    Document parsing: Docling, PyMuPDF
+
+    Scraping: BeautifulSoup
+
+```
+
+
 
