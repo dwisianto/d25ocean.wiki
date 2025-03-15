@@ -43,5 +43,15 @@ for paragraph in paragraphs:
 - [dspy.ai](https://dspy.ai/) - [dspy](https://github.com/stanfordnlp/dspy)
   - litellm: [7907](https://github.com/stanfordnlp/dspy/issues/7907)
   - [273](https://github.com/stanfordnlp/dspy/issues/273)
-- 
+```
+mixtral = dspy.OpenAI(
+    model="mistralai/Mixtral-8x7B-Instruct-v0.1",
+    max_tokens=250,
+    model_type="chat",
+    api_key=os.environ["TOGETHER_API_KEY"],
+    api_base="https://api.together.xyz/v1",
+)
+
+dspy.settings.configure(lm=mixtral)
+```
 
