@@ -83,6 +83,7 @@ dspy.settings.configure(lm=mixtral)
   - [AdalFlow](https://github.com/SylphAI-Inc/AdalFlow)
 - flow
   - https://www.sylph.ai/
+  - https://github.com/zou-group/textgrad
 - chess
   - https://python-chess.readthedocs.io/en/latest/index.html#
   - 
