@@ -81,6 +81,8 @@ dspy.settings.configure(lm=mixtral)
 - https://leanaileaderboard.com/
 - dspy
   - [AdalFlow](https://github.com/SylphAI-Inc/AdalFlow)
+- flow
+  - https://www.sylph.ai/
 - chess
   - https://python-chess.readthedocs.io/en/latest/index.html#
   - 
