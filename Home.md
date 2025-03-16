@@ -59,4 +59,7 @@ dspy.settings.configure(lm=mixtral)
 # 2025-03-16
 
 - https://leanaileaderboard.com/
+- chess
+  - https://python-chess.readthedocs.io/en/latest/index.html#
+  - 
 
