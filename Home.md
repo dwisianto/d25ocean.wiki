@@ -14,7 +14,7 @@ Welcome to the d25ocean wiki!
 - [digital_ocean](https://www.digitalocean.com/)
   - [login](https://cloud.digitalocean.com/login)
 
-
+- logging
 ```
 import os
 import logging
@@ -32,7 +32,8 @@ logging.basicConfig(
     format='%(asctime)s - %(levelname)s - %(message)s'
 )
 ```
-
+- misc
+  - [mac-benchmarks](https://browser.geekbench.com/mac-benchmarks)
 
 ### Inspiration
 
