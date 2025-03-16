@@ -15,6 +15,25 @@ Welcome to the d25ocean wiki!
   - [login](https://cloud.digitalocean.com/login)
 
 
+```
+import os
+import logging
+import datetime
+
+log_dir_clean = True
+log_file_dir = __file__ +"_log"
+log_dir_clean_lst = [os.remove(os.path.join(log_file_dir,f)) for f in os.listdir(log_file_dir) if log_dir_clean]
+os.makedirs(log_file_dir, exist_ok=True)
+log_file = f"{log_file_dir}/log_{datetime.datetime.now().strftime('%Y%m%d_%H%M%S')}.log.txt"
+logging.basicConfig(
+    filename=log_file,
+    level=logging.DEBUG,  # Set the minimum logging level
+    filemode='w',        # 'w' to overwrite, 'a' to append
+    format='%(asctime)s - %(levelname)s - %(message)s'
+)
+```
+
+
 ### Inspiration
 
 - Text Splitting
