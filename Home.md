@@ -84,6 +84,7 @@ dspy.settings.configure(lm=mixtral)
 - flow
   - https://www.sylph.ai/
   - https://github.com/zou-group/textgrad
+  - [issues91](https://github.com/zou-group/textgrad/issues/91)
 - chess
   - https://python-chess.readthedocs.io/en/latest/index.html#
   - 
