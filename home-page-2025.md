@@ -115,22 +115,19 @@ Out of all the papers on RAG published in January, these ones caught our eye:
 
 
     Backend: FastAPI
-
     Database: PostgreSQL for document storage
-
     Vector search: FAISS for efficient indexing
-
     Embeddings: OpenAI's embedding models
-
     Frontend: Next.js Bootstrap & Custom CSS JavaScript
-
     Caching: Redis
-
     Document parsing: Docling, PyMuPDF
-
     Scraping: BeautifulSoup
 
 ```
 
+## TextGrad
 
+- https://arxiv.org/pdf/2305.03495
+- https://www.reddit.com/r/ArtificialInteligence/comments/1dosxxo/textgrad_controlling_llm_behavior_via_text/
+- https://github.com/microsoft/LMOps/blob/main/prompt_optimization/README.md
 
