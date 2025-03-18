@@ -87,5 +87,5 @@ dspy.settings.configure(lm=mixtral)
   - [issues91](https://github.com/zou-group/textgrad/issues/91)
 - chess
   - https://python-chess.readthedocs.io/en/latest/index.html#
-  - 
+  - https://github.com/microsoft/LMOps/blob/main/prompt_optimization/README.md
 
