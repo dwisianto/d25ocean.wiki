@@ -90,3 +90,4 @@ dspy.settings.configure(lm=mixtral)
   - https://github.com/microsoft/LMOps/blob/main/prompt_optimization/README.md
   - https://github.com/microsoft/LMOps/blob/main/prompt_optimization/README.md
   - https://github.com/UCSB-NLP-Chang/TextGrad
+  - https://github.com/hishamalyahya/semantic_backprop
