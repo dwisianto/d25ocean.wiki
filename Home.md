@@ -88,4 +88,4 @@ dspy.settings.configure(lm=mixtral)
 - chess
   - https://python-chess.readthedocs.io/en/latest/index.html#
   - https://github.com/microsoft/LMOps/blob/main/prompt_optimization/README.md
-
+  - https://github.com/microsoft/LMOps/blob/main/prompt_optimization/README.md
