@@ -85,7 +85,8 @@ dspy.settings.configure(lm=mixtral)
   - https://www.sylph.ai/
   - https://github.com/zou-group/textgrad
   - [issues91](https://github.com/zou-group/textgrad/issues/91)
-- chess
+- text-grad
   - https://python-chess.readthedocs.io/en/latest/index.html#
   - https://github.com/microsoft/LMOps/blob/main/prompt_optimization/README.md
   - https://github.com/microsoft/LMOps/blob/main/prompt_optimization/README.md
+  - https://github.com/UCSB-NLP-Chang/TextGrad
