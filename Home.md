@@ -92,3 +92,11 @@ dspy.settings.configure(lm=mixtral)
   - https://github.com/UCSB-NLP-Chang/TextGrad
   - https://github.com/hishamalyahya/semantic_backprop
   - https://www.reddit.com/r/ArtificialInteligence/comments/1dosxxo/textgrad_controlling_llm_behavior_via_text/
+
+
+### 2025-03-22
+
+- https://github.com/breandan/picograd
+- https://github.com/karpathy/micrograd
+- https://github.com/tinygrad/tinygrad
+- https://github.com/tinygrad/teenygrad
