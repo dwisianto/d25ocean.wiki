@@ -1,5 +1,6 @@
 
 
+###
 
 ```
 alias pwdp='cd $(PWD -P)'
@@ -25,4 +26,10 @@ acd2__(){ conda "create --yes --name $(basename $(pwd)) python=3.11" ; }
 
 acd3_(){ echo "$(which pip) install -r $(pwd)/req.txt" ; }
 acd3__(){ eval "$(which pip) install -r $(pwd)/req.txt" ; }
+```
+
+### Two
+
+```
+lg8VWzaXmgw2yIs6IWbtzdkxZ-nxtznrBYjaTlB3xUkbT9Fd8ROeTsH1HycwrYkWv-tCEnUlDT3BlbkFJGg5A1LZGOd_8kZYVP_mb6VPoSNOjcgE9oqLLlhwW-kw6XfKLkdqnF8v6r8P_H-j9Xipeg
 ```
