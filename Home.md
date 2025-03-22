@@ -96,7 +96,10 @@ dspy.settings.configure(lm=mixtral)
 
 ### 2025-03-22
 
-- https://github.com/breandan/picograd
-- https://github.com/karpathy/micrograd
-- https://github.com/tinygrad/tinygrad
-- https://github.com/tinygrad/teenygrad
+- Grad
+  - https://github.com/breandan/picograd
+  - https://github.com/karpathy/micrograd
+  - https://github.com/tinygrad/tinygrad
+  - https://github.com/tinygrad/teenygrad
+- https://github.com/microsoft/PromptWizard/
+
