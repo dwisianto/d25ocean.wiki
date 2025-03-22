@@ -102,4 +102,5 @@ dspy.settings.configure(lm=mixtral)
   - https://github.com/tinygrad/tinygrad
   - https://github.com/tinygrad/teenygrad
 - https://github.com/microsoft/PromptWizard/
+- https://github.com/wikipedia2vec/wikipedia2vec
 
