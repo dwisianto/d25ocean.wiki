@@ -1,6 +1,6 @@
 - Home [h24](home-page-2024) [h25](home-page-2025)
   - DOcean  [do24](digital-ocean-2024) [do25](digital-ocean-2025)
-  - Shell
+  - Shell - bash [anaconda](shell-anaconda)
   - VSCode [customization](vscode-customization)
   - Git [routine](git-routines)
   - Docker [routine](docker-routines)
