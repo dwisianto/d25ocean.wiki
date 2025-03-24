@@ -107,6 +107,7 @@ dspy.settings.configure(lm=mixtral)
   - https://github.com/wikipedia2vec/wikipedia2vec
   - https://arxiv.org/abs/1812.06280
   - https://cookbook.openai.com/examples/embedding_wikipedia_articles_for_search
+  - https://www.kaggle.com/code/pritishmishra/gpt-training-on-wikipedia-dataset-from-scratch
 - fine-tuning LLMs
   - I've watched many videos on fine-tuning LLMs this week, but these three stood out the most. If you have time for just one, watch the first one—it covers everything you need to know about fine-tuning and merging models.
   - Video 1: Everything You Need to Know About Fine-tuning and Merging LLMs – A deep dive into fine-tuning techniques like LoRA, QLoRA, PPO, and DPO, presented by Maxime Labonne. Link: https://lnkd.in/gWgebS8Y
