@@ -1,6 +1,7 @@
 Welcome to the d25ocean wiki!
 
 - https://castle.princeton.edu/the-7-levels-of-ai/
+  - https://ankitmaloo.com/bitter-lesson/
 - Complete minimal example
   - Minimum Valuable Protoype
   - https://brainly.com/question/23563336
