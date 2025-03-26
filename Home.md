@@ -119,3 +119,9 @@ Link: https://lnkd.in/g3zAuuJB
   - Video 3: Fine-tuning Large Language Models (LLMs) | w/ Example Code – A hands-on walkthrough with Python code examples.
 Link: https://lnkd.in/gH35hX2q
 
+
+## 2025-04
+
+- WordNet
+https://github.com/VityaVitalich/TaxoLLaMA
+
