@@ -125,3 +125,4 @@ Link: https://lnkd.in/gH35hX2q
 - WordNet
 https://github.com/VityaVitalich/TaxoLLaMA
 - https://community.openai.com/t/openai-sentiment-analysis/599661/10
+- https://github.com/kennethleungty/Keyword-Analysis-with-KeyBERT-and-Taipy
