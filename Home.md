@@ -97,6 +97,7 @@ dspy.settings.configure(lm=mixtral)
 
 ### 2025-03-22
 
+
 - Promp
   - https://github.com/microsoft/PromptWizard/
 - Grad
@@ -119,8 +120,14 @@ Link: https://lnkd.in/g3zAuuJB
   - Video 3: Fine-tuning Large Language Models (LLMs) | w/ Example Code – A hands-on walkthrough with Python code examples.
 Link: https://lnkd.in/gH35hX2q
 
+### 2025-03-27
+
+- https://github.com/SylphAI-Inc/AdalFlow
+
 
 ## 2025-04
+
+
 
 - WordNet
 https://github.com/VityaVitalich/TaxoLLaMA
