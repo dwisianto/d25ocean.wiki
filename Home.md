@@ -122,6 +122,8 @@ Link: https://lnkd.in/gH35hX2q
 
 ### 2025-03-27
 
+- rag
+  - https://github.com/lehoanglong95/rag-all-in-one
 - WordNet
   - https://github.com/VityaVitalich/TaxoLLaMA
   - https://community.openai.com/t/openai-sentiment-analysis/599661/10
