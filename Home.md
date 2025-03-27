@@ -122,14 +122,17 @@ Link: https://lnkd.in/gH35hX2q
 
 ### 2025-03-27
 
-- https://github.com/SylphAI-Inc/AdalFlow
+- WordNet
+  - https://github.com/VityaVitalich/TaxoLLaMA
+  - https://community.openai.com/t/openai-sentiment-analysis/599661/10
+  - https://github.com/kennethleungty/Keyword-Analysis-with-KeyBERT-and-Taipy
 
 
 ## 2025-04
 
+- https://github.com/SylphAI-Inc/AdalFlow
+  - https://github.com/suzgunmirac/BIG-Bench-Hard/tree/main/bbh
 
 
-- WordNet
-https://github.com/VityaVitalich/TaxoLLaMA
-- https://community.openai.com/t/openai-sentiment-analysis/599661/10
-- https://github.com/kennethleungty/Keyword-Analysis-with-KeyBERT-and-Taipy
+
+
