@@ -134,6 +134,10 @@ Link: https://lnkd.in/gH35hX2q
 
 - https://github.com/SylphAI-Inc/AdalFlow
   - https://github.com/suzgunmirac/BIG-Bench-Hard/tree/main/bbh
+- survey
+  - https://github.com/AmberLJC/LLMSys-PaperList/
+- 
+[conda_poetry.pdf](https://github.com/user-attachments/files/19525035/conda_poetry.pdf)
 
 
 
