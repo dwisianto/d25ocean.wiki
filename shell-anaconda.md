@@ -4,6 +4,12 @@
 - [2023-07-poetry-with-conda](https://michhar.github.io/2023-07-poetry-with-conda/)
 - https://github.com/python-poetry/poetry/issues/105#issuecomment-470829436
 
+```
+poetry config virtualenvs.path $CONDA_ENV_PATH
+poetry config virtualenvs.create false
+```
+Where $CONDA_ENV_PATH is the path to the base envs folder (e.g., /Users/myuser/anaconda3/envs).
+
 ###
 
 ```
