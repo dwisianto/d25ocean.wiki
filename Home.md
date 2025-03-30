@@ -134,6 +134,8 @@ Link: https://lnkd.in/gH35hX2q
 
 - https://github.com/SylphAI-Inc/AdalFlow
   - https://github.com/suzgunmirac/BIG-Bench-Hard/tree/main/bbh
+- dataset
+  - https://simple-bench.com/
 - survey
   - https://github.com/AmberLJC/LLMSys-PaperList/
 - anaconda poetry
