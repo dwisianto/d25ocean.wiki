@@ -138,6 +138,7 @@ Link: https://lnkd.in/gH35hX2q
   - https://simple-bench.com/
 - survey
   - https://github.com/AmberLJC/LLMSys-PaperList/
+  - https://github.com/lehoanglong95/rag-all-in-one
 - anaconda poetry
 [conda_poetry.pdf](https://github.com/user-attachments/files/19525035/conda_poetry.pdf)
   - new_conda
