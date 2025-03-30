@@ -1,5 +1,8 @@
 
+## Anaconda and Poetry
+
 - [2023-07-poetry-with-conda](https://michhar.github.io/2023-07-poetry-with-conda/)
+- https://github.com/python-poetry/poetry/issues/105#issuecomment-470829436
 
 ###
 
