@@ -136,8 +136,19 @@ Link: https://lnkd.in/gH35hX2q
   - https://github.com/suzgunmirac/BIG-Bench-Hard/tree/main/bbh
 - survey
   - https://github.com/AmberLJC/LLMSys-PaperList/
-- 
+- anaconda poetry
 [conda_poetry.pdf](https://github.com/user-attachments/files/19525035/conda_poetry.pdf)
+  - new_conda
+  - conda_install_poetry
+  - poetry routine to generate pyproject.toml
+    - poetry init
+    - poetry add ipykernel
+    - poetry lock
+  - conda_env_export
+    - conda env export | grep -v "^prefix: " > environment.yml
+  - recreate_env
+    - conda env create -f environment.yml
+    - poetry install
 
 
 
