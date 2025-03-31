@@ -136,6 +136,7 @@ Link: https://lnkd.in/gH35hX2q
   - https://github.com/suzgunmirac/BIG-Bench-Hard/tree/main/bbh
 - dataset
   - https://simple-bench.com/
+  - [software-eng-bench](https://www.swebench.com/)
 - survey
   - https://github.com/AmberLJC/LLMSys-PaperList/
   - https://github.com/lehoanglong95/rag-all-in-one
