@@ -154,6 +154,7 @@ Link: https://lnkd.in/gH35hX2q
     - conda env create -f environment.yml
     - poetry install
 
-
+- textgrad
+  - [functools-wraps](https://www.geeksforgeeks.org/python-functools-wraps-function/)
 
 
