@@ -156,5 +156,6 @@ Link: https://lnkd.in/gH35hX2q
 
 - textgrad
   - [functools-wraps](https://www.geeksforgeeks.org/python-functools-wraps-function/)
+  - [qa-pairing](https://github.com/Pavansomisetty21/Question-Answer-pair-Generation-using-GEMINI-LLM)
 
 
