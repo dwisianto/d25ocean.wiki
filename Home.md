@@ -1,5 +1,8 @@
 Welcome to the d25ocean wiki!
 
+
+- docling
+  - https://github.com/daveebbelaar/ai-cookbook
 - https://castle.princeton.edu/the-7-levels-of-ai/
   - https://ankitmaloo.com/bitter-lesson/
 - Complete minimal example
