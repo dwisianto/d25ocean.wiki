@@ -5,6 +5,7 @@ Welcome to the d25ocean wiki!
   - https://github.com/daveebbelaar/ai-cookbook
   - https://github.com/pymupdf/RAG/blob/main/pymupdf4llm/pymupdf4llm/helpers/pymupdf_rag.py
   - https://www.arxiv.org/abs/2504.02304
+  - Deduction-Projection Estimators.
 - https://castle.princeton.edu/the-7-levels-of-ai/
   - https://ankitmaloo.com/bitter-lesson/
 - Complete minimal example
