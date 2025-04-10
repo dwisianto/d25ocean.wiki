@@ -20,7 +20,8 @@ Welcome to the d25ocean wiki!
   - https://github.com/MichaelKim0407/tutorial-pip-package
 - [digital_ocean](https://www.digitalocean.com/)
   - [login](https://cloud.digitalocean.com/login)
-
+- Startup
+  - [samaya-ai](https://samaya.ai/about/)
 - logging
 ```
 import os
