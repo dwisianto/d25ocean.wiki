@@ -7,7 +7,7 @@
   - awesome [awesome-world](awesome-world)
 - FastApi [fa24](fast-api-2024) [f-api25](fast-api-2025) 
   - Django
-- Python
+- Python - [restapi](https://realpython.com/api-integration-in-python/)
   - [python-virtualenv](python-virtualenv)
   - [python-datetime](python-datetime)
 - Report 
