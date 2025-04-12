@@ -168,10 +168,8 @@ Link: https://lnkd.in/gH35hX2q
 
 
 - airflow_etl
-  - https://g
-[af_etl_b.pdf](https://github.com/user-attachments/files/19720761/af_etl_b.pdf)
-ithub.com/egehanyorulmaz/reference_etl
-    - 
+  - [reference_etl](https://github.com/egehanyorulmaz/reference_etl) - [af_etl_b.pdf](https://github.com/user-attachments/files/19720761/af_etl_b.pdf)
+  - https://github.com/egehanyorulmaz/reference_etl
   - https://github.com/patricklowe/RyanAir_ETL
     - [af_etl.pdf](https://github.com/user-attachments/files/19720709/af_etl.pdf)
 
