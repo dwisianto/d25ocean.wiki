@@ -167,3 +167,6 @@ Link: https://lnkd.in/gH35hX2q
   - [qa-pairing](https://github.com/Pavansomisetty21/Question-Answer-pair-Generation-using-GEMINI-LLM)
 
 
+- airflow_etl
+  - 
+  - https://github.com/egehanyorulmaz/reference_etl
