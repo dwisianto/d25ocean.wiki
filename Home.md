@@ -168,6 +168,7 @@ Link: https://lnkd.in/gH35hX2q
 
 
 - airflow_etl
+  - [af-edu](https://github.com/renatootescu/ETL-pipeline)
   - [af-etl](https://github.com/gtoonstra/etl-with-airflow)
   - [reference_etl](https://github.com/egehanyorulmaz/reference_etl) - [af_etl_b.pdf](https://github.com/user-attachments/files/19720761/af_etl_b.pdf)
   - https://github.com/egehanyorulmaz/reference_etl
