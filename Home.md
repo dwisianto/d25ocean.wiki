@@ -175,3 +175,8 @@ Link: https://lnkd.in/gH35hX2q
   - https://github.com/patricklowe/RyanAir_ETL
     - [af_etl.pdf](https://github.com/user-attachments/files/19720709/af_etl.pdf)
 
+
+- Reinforcement Learning
+  - https://lucasjanson.fas.harvard.edu/courses/CS_Stat_184_0.html
+  - 
+
