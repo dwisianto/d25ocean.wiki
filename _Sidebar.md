@@ -5,8 +5,8 @@
   - Git [routine](git-routines)
   - Docker [routine](docker-routines)
   - awesome [awesome-world](awesome-world)
-- FastApi [fa24](fast-api-2024) [f-api25](fast-api-2025) 
-  - Django
+- Dash [dash25pages](dash25-pages) - Flask
+  - FastApi [fa24](fast-api-2024) [f-api25](fast-api-2025) - Django
 - Python - [restapi](https://realpython.com/api-integration-in-python/)
   - [python-virtualenv](python-virtualenv)
   - [python-datetime](python-datetime)
