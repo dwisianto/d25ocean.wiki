@@ -7,6 +7,7 @@ Welcome to the d25ocean wiki!
   - https://www.arxiv.org/abs/2504.02304
   - https://www.timescale.com/blog/document-loading-parsing-and-cleaning-in-ai-applications#extracting-text-from-the-web
   - Deduction-Projection Estimators.
+  - https://github.com/PolBaladas/torsimany?tab=readme-ov-file
 - https://castle.princeton.edu/the-7-levels-of-ai/
   - https://ankitmaloo.com/bitter-lesson/
 - Complete minimal example
