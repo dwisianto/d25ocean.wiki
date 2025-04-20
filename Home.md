@@ -1,6 +1,6 @@
 Welcome to the d25ocean wiki!
 
-
+- dash-chat
 
 - docling - [markitdown](https://github.com/microsoft/markitdown) - textract - 
   - https://github.com/daveebbelaar/ai-cookbook
@@ -14,6 +14,8 @@ Welcome to the d25ocean wiki!
   - https://dl.acm.org/doi/pdf/10.1145/3637528.3671542
 - dash
   - https://stackoverflow.com/questions/73505769/is-it-possible-to-register-dash-pages-from-an-external-module
+- dash-chat
+  - https://pypi.org/project/dash-chat/
 - Complete minimal example
   - Minimum Valuable Protoype
   - https://brainly.com/question/23563336
