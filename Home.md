@@ -1,6 +1,7 @@
 Welcome to the d25ocean wiki!
 
 
+
 - docling - [markitdown](https://github.com/microsoft/markitdown) - textract - 
   - https://github.com/daveebbelaar/ai-cookbook
   - https://github.com/pymupdf/RAG/blob/main/pymupdf4llm/pymupdf4llm/helpers/pymupdf_rag.py
@@ -11,6 +12,8 @@ Welcome to the d25ocean wiki!
 - https://castle.princeton.edu/the-7-levels-of-ai/
   - https://ankitmaloo.com/bitter-lesson/
   - https://dl.acm.org/doi/pdf/10.1145/3637528.3671542
+- dash
+  - https://stackoverflow.com/questions/73505769/is-it-possible-to-register-dash-pages-from-an-external-module
 - Complete minimal example
   - Minimum Valuable Protoype
   - https://brainly.com/question/23563336
