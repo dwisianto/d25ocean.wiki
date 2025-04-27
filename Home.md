@@ -3,6 +3,7 @@ Welcome to the d25ocean wiki!
 - docling-embedding-search-chat
   - https://github.com/daveebbelaar/ai-cookbook
   - https://lancedb.github.io/lancedb/embeddings/
+  - https://github.com/lancedb/vectordb-recipes/tree/main
   - https://huggingface.co/sentence-transformers
   - 
 - docling - [markitdown](https://github.com/microsoft/markitdown) - textract - 
