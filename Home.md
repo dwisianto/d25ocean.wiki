@@ -1,10 +1,12 @@
 Welcome to the d25ocean wiki!
 
-- dash-chat
-
-- docling - [markitdown](https://github.com/microsoft/markitdown) - textract - 
+- docling-embedding-search-chat
+  - 
   - https://github.com/daveebbelaar/ai-cookbook
-  - https://github.com/pymupdf/RAG/blob/main/pymupdf4llm/pymupdf4llm/helpers/pymupdf_rag.py
+  - https://huggingface.co/sentence-transformers
+  = 
+- docling - [markitdown](https://github.com/microsoft/markitdown) - textract - 
+    - https://github.com/pymupdf/RAG/blob/main/pymupdf4llm/pymupdf4llm/helpers/pymupdf_rag.py
   - https://www.arxiv.org/abs/2504.02304
   - https://www.timescale.com/blog/document-loading-parsing-and-cleaning-in-ai-applications#extracting-text-from-the-web
   - Deduction-Projection Estimators.
