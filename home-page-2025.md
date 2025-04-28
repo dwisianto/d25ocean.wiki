@@ -5,7 +5,8 @@
 
 ## 2025-02-28
 
-- PdF
+- PDF
+  - https://www.xbrl.org/a-getting-started-guide-experimenting-with-llms-for-xbrl-analysis/
   - https://github.com/stanfordnlp/string2string
   - pyalign
 
