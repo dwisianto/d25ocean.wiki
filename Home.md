@@ -6,6 +6,7 @@ Welcome to the d25ocean wiki!
   - https://github.com/lancedb/vectordb-recipes/tree/main
   - https://huggingface.co/sentence-transformers
   - https://arxiv.org/pdf/2002.05202
+  - https://github.com/OSU-NLP-Group/HippoRAG
 - docling - [markitdown](https://github.com/microsoft/markitdown) - textract - 
     - https://github.com/pymupdf/RAG/blob/main/pymupdf4llm/pymupdf4llm/helpers/pymupdf_rag.py
   - https://www.arxiv.org/abs/2504.02304
