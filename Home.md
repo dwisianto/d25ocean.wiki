@@ -192,3 +192,36 @@ Link: https://lnkd.in/gH35hX2q
   - https://stackoverflow.com/questions/47518874/how-do-i-run-python-asyncio-code-in-a-jupyter-notebook
   - https://stackoverflow.com/questions/60266843/how-to-run-async-function-in-airflow
 
+## 25-05
+
+#### 25-05-10
+
+s0
+```
+lancedb
+datasets 
+sentence-transformers
+```
+
+s1
+```
+from datasets import load_dataset
+wiki_ds = load_dataset("wikimedia/wikipedia", "20231101.en")
+```
+
+s3
+```
+# Example using Sentence Transformers
+from sentence_transformers import SentenceTransformer
+# Ensure MODEL_NAME is defined (e.g., 'all-MiniLM-L6-v2')
+MODEL_NAME='all-MiniLM-L6-v2'
+model = SentenceTransformer(MODEL_NAME)
+VECTOR_DIM = model.get_sentence_embedding_dimension()
+```
+
+s4
+```
+
+```
+
+
