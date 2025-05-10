@@ -227,4 +227,41 @@ s4
 
 ```
 
+#### 20250-05-10-tuple
+
+```
+
+d11={'f':'f','q':'q','a':'a'}
+d12={'q':'q','a':'a'}
+d13={'q':'a','q2':'a2'}
+t1=( d11, d12, d13 )
+
+d21={'q':'q','a':'a'}
+d22={'q':'q','b':'b'}
+
+
+d31={'q':'q','a':'a'}
+d32={'q':'q','b':'b'}
+
+t2=( d21, d22, d12, d11)
+t3=( d31, d32 )
+print(t1)
+print(t2)
+print(t3)
+
+l1 = [ t1, t2, t3 ]
+print(l1)
+
+#
+for i0, t0 in enumerate(t1, start=1):
+    print(f"{i0} - {t0}")
+
+#
+t8=tuple()
+for i0, l0 in enumerate(l1):
+    print(f"{i0} - {l0}")
+    t8 += t0
+
+print(f"xxx - {t8}")
+```
 
