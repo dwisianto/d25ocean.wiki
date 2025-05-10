@@ -196,6 +196,9 @@ Link: https://lnkd.in/gH35hX2q
 
 #### 25-05-10
 
+- https://docs.lancedb.com/core/app-gallery/wiki
+
+
 s0
 ```
 lancedb
