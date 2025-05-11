@@ -230,6 +230,11 @@ s4
 
 #### 20250-05-10-tuple
 
+
+- https://stackoverflow.com/questions/8369606/how-to-sort-tuple-in-python
+- group-by
+- dictionary <-> tuple
+
 ```
 
 d11={'f':'f','q':'q','a':'a'}
