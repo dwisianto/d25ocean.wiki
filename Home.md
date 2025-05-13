@@ -271,3 +271,17 @@ for i0, l0 in enumerate(l1):
 print(f"xxx - {t8}")
 ```
 
+#### SSL-Error
+
+```
+Possible solutions were
+
+    Update to the latest version of [certifi](https://pypi.org/project/certifi/), i.e. pip install --upgrade certifi
+    Use [pip-system-certs](https://pypi.org/project/pip-system-certs/) to use the latest trusted certificates on your system.
+    Set environment variables SSL_CERT_FILE and REQUESTS_CA_BUNDLE to the value of python -m certifi:
+
+CERT_PATH=$(python -m certifi)
+export SSL_CERT_FILE=${CERT_PATH}
+export REQUESTS_CA_BUNDLE=${CERT_PATH}
+```
+
