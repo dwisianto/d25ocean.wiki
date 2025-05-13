@@ -285,3 +285,21 @@ export SSL_CERT_FILE=${CERT_PATH}
 export REQUESTS_CA_BUNDLE=${CERT_PATH}
 ```
 
+#### Docling CPU
+
+```
+$ pip3 install --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cpu
+# Create a python 3.13 virtualenv
+python3.13 -m venv venv
+source ./venv/bin/activate
+
+# Install torch nightly builds, see https://pytorch.org/
+pip3 install --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cpu
+
+# Install docling
+pip3 install docling
+
+# Run docling
+docling --no-ocr https://arxiv.org/pdf/2408.09869
+```
+
