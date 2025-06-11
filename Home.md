@@ -1,5 +1,8 @@
 Welcome to the d25ocean wiki!
 
+- Chain of Agents
+  - https://huggingface.co/blog/Kseniase/coa-and-co-rag
+  - 
 - docling-embedding-search-chat
   - https://github.com/daveebbelaar/ai-cookbook
   - https://lancedb.github.io/lancedb/embeddings/
