@@ -307,5 +307,17 @@ docling --no-ocr https://arxiv.org/pdf/2408.09869
 ```
 
 
+# 2025-07-04
 
+- ssh passwordless
+  - ssh-copy-id username@ip_address
+  - ~/.ssh/config
+```
+Host ip.address
+  User username
+  HostName ip.address
+  IdentityFile /home/user_name/.ssh/id_rsa
+```
+- anaconda
+- 
 
