@@ -307,7 +307,9 @@ docling --no-ocr https://arxiv.org/pdf/2408.09869
 ```
 
 
-# 2025-07-04
+# 2025-07-04 Crontab
+
+### SSH
 
 - ssh passwordless
   - ssh-copy-id username@ip_address
@@ -318,9 +320,15 @@ Host ip.address
   HostName ip.address
   IdentityFile /home/user_name/.ssh/id_rsa
 ```
-- anaconda
-- crontab
-- emacs editor
+
+### emacs editor
+
+- ~/.bash_profile
+- if [[ "$(pgrep emacs)" -lt 0 ]]; then emacsclient -c -a "" ;fi 
+- export EDITOR='emacsclient -t'
 - export EDITOR='emacs -nw'
+
+### anaconda
+
 - 
 
