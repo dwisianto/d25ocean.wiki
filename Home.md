@@ -1,5 +1,7 @@
 Welcome to the d25ocean wiki!
 
+- Cypher
+  - https://github.com/aplbrain/grand-cypher
 - Chain of Agents
   - https://huggingface.co/blog/Kseniase/coa-and-co-rag
   - https://github.com/rudrankriyam/Chain-of-Agents
