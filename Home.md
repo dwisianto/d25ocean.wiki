@@ -330,5 +330,5 @@ export VISUAL='emacs'
 
 ### anaconda
 
-- 
+- https://github.com/mmaz/systemd-conda 
 
