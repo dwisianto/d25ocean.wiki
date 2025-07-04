@@ -324,9 +324,9 @@ Host ip.address
 ### emacs editor
 
 - ~/.bash_profile
-- if [[ "$(pgrep emacs)" -lt 0 ]]; then emacsclient -c -a "" ;fi 
-- export EDITOR='emacsclient -t'
-- export EDITOR='emacs -nw'
+if [[ "$(pgrep emacs)" -lt 0 ]]; then emacsclient -c -a "" ;fi 
+export EDITOR='emacs'
+export VISUAL='emacs'
 
 ### anaconda
 
