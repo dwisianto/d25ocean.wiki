@@ -309,6 +309,9 @@ docling --no-ocr https://arxiv.org/pdf/2408.09869
 
 # 2025-07-04 Crontab
 
+### Backup 
+crontab -l > my_crontab.backup
+
 ### SSH
 
 - ssh passwordless
