@@ -319,5 +319,8 @@ Host ip.address
   IdentityFile /home/user_name/.ssh/id_rsa
 ```
 - anaconda
+- crontab
+- emacs editor
+- export EDITOR='emacs -nw'
 - 
 
