@@ -1,7 +1,10 @@
 Welcome to the d25ocean wiki!
 
+- NPM certificates
+- https://github.com/npm/npm/issues/5789
 - Cypher
   - https://github.com/aplbrain/grand-cypher
+
 - Chain of Agents
   - https://huggingface.co/blog/Kseniase/coa-and-co-rag
   - https://github.com/rudrankriyam/Chain-of-Agents
