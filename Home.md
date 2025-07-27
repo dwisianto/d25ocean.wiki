@@ -1,5 +1,8 @@
 Welcome to the d25ocean wiki!
 
+- Reasoning
+- https://www.youtube.com/watch?v=ebnX5Ur1hBk&t=3376s
+
 - NPM certificates
 - https://github.com/npm/npm/issues/5789
 - Cypher
