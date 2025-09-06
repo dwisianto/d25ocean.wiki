@@ -1,5 +1,7 @@
 Welcome to the d25ocean wiki!
 
+- agentic 
+  - bedrock https://www.anthropic.com/engineering/building-effective-agents
 - question-answering
   - https://arxiv.org/html/2503.19213v1
 - compression
