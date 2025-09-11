@@ -1,5 +1,10 @@
 Welcome to the d25ocean wiki!
 
+- Grading By Judge
+
+![llm_grading_llm](https://github.com/user-attachments/assets/35eadc45-a71f-449a-a360-36f7ecfb7606)
+
+
 - https://opensemanticsearch.org/
 - agentic 
   - bedrock https://www.anthropic.com/engineering/building-effective-agents
