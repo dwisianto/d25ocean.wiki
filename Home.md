@@ -2,6 +2,7 @@ Welcome to the d25ocean wiki!
 
 - Grading By Judge
 
+- [llms_grading_other_llms](https://www.reddit.com/r/LocalLLaMA/comments/1j1npv1/llms_grading_other_llms/)
 ![llm_grading_llm](https://github.com/user-attachments/assets/35eadc45-a71f-449a-a360-36f7ecfb7606)
 
 
