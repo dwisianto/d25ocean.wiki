@@ -1,5 +1,6 @@
 Welcome to the d25ocean wiki!
 
+- https://inflection.ai/about
 - https://www.youtube.com/watch?v=f84n5oFoZBc
 
 - Grading By Judge
