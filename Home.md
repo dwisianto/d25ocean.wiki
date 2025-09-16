@@ -1,5 +1,7 @@
 Welcome to the d25ocean wiki!
 
+- https://www.youtube.com/watch?v=f84n5oFoZBc
+
 - Grading By Judge
 
 - [llms_grading_other_llms](https://www.reddit.com/r/LocalLLaMA/comments/1j1npv1/llms_grading_other_llms/)
