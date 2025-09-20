@@ -1,6 +1,7 @@
 Welcome to the d25ocean wiki!
 
 
+- https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html
 - prompt generator
 - https://github.com/promptslab
 - https://github.com/aws-samples/claude-prompt-generator
