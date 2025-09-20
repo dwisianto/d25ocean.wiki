@@ -2,6 +2,7 @@ Welcome to the d25ocean wiki!
 
 
 - prompt generator
+- https://github.com/promptslab
 - https://github.com/aws-samples/claude-prompt-generator
 - https://inflection.ai/about
 - https://www.youtube.com/watch?v=f84n5oFoZBc
