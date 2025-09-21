@@ -1,5 +1,8 @@
 Welcome to the d25ocean wiki!
 
+- ollama knowledge-base
+https://blog.greenflux.us/building-a-knowledge-graph-locally-with-neo4j-and-ollama/
+
 - https://neo4j.com/blog/knowledge-graph/rdf-vs-property-graphs-knowledge-graphs/?utm_source=GSearch&utm_medium=PaidSearch&utm_campaign=CTAMER_CRSearch_SRNAEast_Non-Brand_DSA&utm_content=PCCoreDB_SCCoreBrand_Misc&utm_term=&gad_source=1&gad_campaignid=20973570601&gclid=CjwKCAjwobnGBhBNEiwAu2mpFFA5TVK2iOEY9J0HnzJqbURIvEZoRzXKA3hmjvL0edAPKwBhaDpByhoC82wQAvD_BwE
 
 - https://www.llamaindex.ai/blog/customizing-property-graph-index-in-llamaindex
