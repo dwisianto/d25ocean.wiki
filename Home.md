@@ -1,5 +1,7 @@
 Welcome to the d25ocean wiki!
 
+- knowledge-graph-evaluation
+https://developer.nvidia.com/blog/insights-techniques-and-evaluation-for-llm-driven-knowledge-graphs/
 - ollama knowledge-base
 https://blog.greenflux.us/building-a-knowledge-graph-locally-with-neo4j-and-ollama/
 
