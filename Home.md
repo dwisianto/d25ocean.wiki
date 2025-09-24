@@ -1,5 +1,8 @@
 Welcome to the d25ocean wiki!
 
+- Summarization
+  - https://arxiv.org/abs/2310.10570
+
 - war_and_peace
   - https://www.reddit.com/r/ayearofwarandpeace/
 - knowledge-graph-evaluation
