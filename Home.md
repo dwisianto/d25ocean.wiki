@@ -2,6 +2,7 @@ Welcome to the d25ocean wiki!
 
 - Summarization
   - https://arxiv.org/abs/2310.10570
+  - https://github.com/kyaiooiayk/Awesome-LLM-Large-Language-Models-Notes
 
 - war_and_peace
   - https://www.reddit.com/r/ayearofwarandpeace/
