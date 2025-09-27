@@ -1,5 +1,8 @@
 Welcome to the d25ocean wiki!
 
+- StructOut
+  - https://docs.aws.amazon.com/nova/latest/userguide/prompting-structured-output.html
+
 - Summarization
   - https://arxiv.org/abs/2310.10570
   - https://github.com/kyaiooiayk/Awesome-LLM-Large-Language-Models-Notes
