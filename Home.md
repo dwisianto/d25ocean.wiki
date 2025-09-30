@@ -1,5 +1,8 @@
 Welcome to the d25ocean wiki!
 
+- vec db
+  - https://www.reddit.com/r/Rag/comments/1ntdgsd/youre_in_an_ai_engineering_interview_and_they_ask/
+
 - 2025-09-27
   - txtUnd
     - https://docs.aws.amazon.com/nova/latest/userguide/prompting-text-understanding.html
