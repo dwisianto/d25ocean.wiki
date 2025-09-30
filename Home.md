@@ -1,5 +1,7 @@
 Welcome to the d25ocean wiki!
 
+- Bedrock Converse
+  - https://aws.plainenglish.io/from-struggling-with-pdfs-to-smooth-sailing-how-claudes-converse-api-in-aws-bedrock-can-save-your-8ad4b563a299
 - vec db
   - https://www.reddit.com/r/Rag/comments/1ntdgsd/youre_in_an_ai_engineering_interview_and_they_ask/
   - https://github.com/aws-samples/sample-bedrock-converse-api
