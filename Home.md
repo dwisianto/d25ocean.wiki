@@ -1,5 +1,7 @@
 Welcome to the d25ocean wiki!
 
+- Claude Code
+  - https://www.llamaindex.ai/blog/adding-document-understanding-to-claude-code
 - Bedrock Converse
   - https://aws.plainenglish.io/from-struggling-with-pdfs-to-smooth-sailing-how-claudes-converse-api-in-aws-bedrock-can-save-your-8ad4b563a299
 - vec db
